@@ -1186,8 +1186,23 @@ export const pageSelectionChanging = () => {
 };
 
 // For usage, see editViewFrame.switchContentPage()
-export const prepareToSavePage = () => {
+export const getBodyContentForSavePage = () => {
     theOneBubbleManager.turnOffBubbleEditing();
+    // Active element should be forced to blur
+    if (document.activeElement instanceof HTMLElement) {
+        document.activeElement.blur();
+    }
+    return document.body.innerHTML;
+};
+
+export const userStylesheetContent = () => {
+    const ss: CSSStyleSheet | undefined = Array.from(document.styleSheets).find(
+        s => s.title === "userModifiedStyles"
+    ) as CSSStyleSheet;
+    if (!ss) return "";
+    return Array.from(ss.cssRules)
+        .map(rule => rule.cssText)
+        .join("\n");
 };
 
 export const pageUnloading = () => {
