@@ -7,8 +7,8 @@
 .frontCover {
     background-color: @dark;
     .bloom-editable {
-        // you can't see the default border with a black background
-        border-color: rgba(69, 69, 69, 0.5);
+        // you can't see the default outline with a black background
+        outline-color: rgba(69, 69, 69, 0.5);
     }
 }
 
@@ -22,6 +22,8 @@
     }
 
     div.bloom-editable {
-        border: thin solid white;
+        // border: thin solid white;
+        outline: 1px solid white;
+        outline-offset: -1px;
     }
 }
