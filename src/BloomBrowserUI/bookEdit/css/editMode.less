@@ -83,7 +83,13 @@ body {
 }
 /*+}*/
 div.bloom-imageContainer {
-    border: 1px solid @MediumGray;
+    // border: 1px solid @MediumGray;
+    // box-shadow: inset 1px 1px 1px 1px @MediumGray;
+
+    // outline: 1px solid @MediumGray;
+    // outline-offset: -1px;
+
+    box-shadow: 0 0 0 1px @MediumGray;
 }
 
 // The editing buttons are hidden when this class is added (currently by motion and comic tools)
@@ -388,13 +394,17 @@ button.moveButton {
 textarea,
 div.bloom-editable,
 div.pageLabel[contenteditable="true"] {
-    border: thin solid @MediumGray;
+    //border: thin solid @MediumGray;
+    box-shadow: 0 0 0 1px @MediumGray;
     /*[disabled]min-height:34px;*/
 }
 /*need a darker border when we have a background color*/
 .coverColor textarea,
 div.bloom-editable {
-    border: thin solid rgba(0, 0, 0, 0.2);
+    // border: thin solid rgba(0, 0, 0, 0.2);
+    // outline: 1px solid rgba(0, 0, 0, 0.2);
+    // outline-offset: -1px;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.2);
 }
 img.hoverUp {
     background-color: @bloom-buff;
