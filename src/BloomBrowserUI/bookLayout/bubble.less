@@ -17,6 +17,7 @@
 .bloom-imageContainer:not(.hoverUp) .bloom-textOverPicture {
     .bloom-editable {
         border: none;
+        box-shadow: none;
 
         &:after {
             display: none !important;
@@ -33,6 +34,7 @@
     }
     .bloom-imageContainer {
         border: none; // overwrite rule from editMode.less
+        box-shadow: none;
     }
 }
 
@@ -137,13 +139,15 @@
         // This rule now works for regular just text bubbles and picture or video over picture.
         div:focus,
         video:focus {
-            border: 1px solid @bloom-blue;
-            box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1), 0 0 8px @bloom-blue;
+            //border: 1px solid @bloom-blue;
+            box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1), 0 0 8px @bloom-blue,
+                inset 0 0 0 1px @bloom-blue;
         }
 
         .bloom-translationGroup {
             background: transparent; // don't want to worry about what background the image has
             border: none;
+            box-shadow: none;
             z-index: @textOverPictureZIndex;
             .bloom-editable {
                 min-width: @MinTextBoxWidth - 3;
@@ -227,9 +231,9 @@
             .bloom-editable {
                 &:focus {
                     // Overrides the inherited values from editMode.less, which are a slightly different shade of blue.
-                    border: 1px solid @bloom-blue;
+                    //border: 1px solid @bloom-blue;
                     box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1),
-                        0 0 8px @bloom-blue;
+                        0 0 8px @bloom-blue, inset 0 0 0 1px @bloom-blue;
                 }
             }
         }
