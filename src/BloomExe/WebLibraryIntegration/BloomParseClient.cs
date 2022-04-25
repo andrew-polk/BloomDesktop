@@ -22,8 +22,8 @@ namespace Bloom.WebLibraryIntegration
 		{
 			var keys = AccessKeys.GetAccessKeys(BookUpload.UploadBucketNameForCurrentEnvironment);
 
-			RestApiKey = keys.ParseApiKey;
-			ApplicationId = keys.ParseApplicationKey;
+			RestApiKey = "";// keys.ParseApiKey;
+			ApplicationId = "myAppId";// keys.ParseApplicationKey;
 		}
 
 		public void SetLoginData(string account, string parseUserObjectId, string sessionToken, string destination)
@@ -124,7 +124,7 @@ namespace Bloom.WebLibraryIntegration
 		private void SetCommonHeaders(RestRequest request)
 		{
 			request.AddHeader("X-Parse-Application-Id", ApplicationId);
-			request.AddHeader("X-Parse-REST-API-Key", RestApiKey); // REVIEW: Is this actually needed/used by our own parse-server? parse-server index.js suggests it is optional.
+			//request.AddHeader("X-Parse-REST-API-Key", RestApiKey); // REVIEW: Is this actually needed/used by our own parse-server? parse-server index.js suggests it is optional.
 		}
 
 		private RestRequest MakePostRequest(string path)

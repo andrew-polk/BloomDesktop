@@ -349,15 +349,16 @@ const dev: IConnection = {
 };
 
 // If we need it this allows us to work with a local parse server database.
-// const local: IConnection = {
-//     headers: {
-//         "Content-Type": "text/json",
-//         "X-Parse-Application-Id": "myAppId",
-//     },
-//     url: "http://localhost:1337/parse/",
-// };
+const local: IConnection = {
+    headers: {
+        "Content-Type": "text/json",
+        "X-Parse-Application-Id": "myAppId"
+    },
+    url: "http://localhost:1337/parse/"
+};
 
 export function getConnection(bucketName: string): IConnection {
+    return local;
     if (bucketName.endsWith("-Sandbox")) {
         return dev;
     }
