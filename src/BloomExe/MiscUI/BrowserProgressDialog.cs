@@ -35,10 +35,10 @@ namespace Bloom.MiscUI
 	/// responding to paint events, a click on the buttons, and and so forth.</remarks>
 	public class BrowserProgressDialog
 	{
-		public static void DoWorkWithProgressDialog(BloomWebSocketServer socketServer, string title, Func<IWebSocketProgress, BackgroundWorker,bool> doWhat, Action<Form> doWhenMainActionFalse = null, Action<Form> doWhenCancel = null)
+		public static void DoWorkWithProgressDialog(BloomWebSocketServer socketServer, string title, Func<IWebSocketProgress, BackgroundWorker,bool> doWhat, Action<Form> doWhenMainActionFalse = null, IWin32Window owner = null)
 		{
 			var kProgressContextName = "progress";
-			BrowserProgressDialog.DoWorkWithProgressDialog(socketServer, kProgressContextName,
+			DoWorkWithProgressDialog(socketServer, kProgressContextName,
 				() => new ReactDialog("ProgressDialogBundle",
 						// props to send to the react component
 						new
@@ -50,8 +50,8 @@ namespace Bloom.MiscUI
 							showReportButton = "if-error",
 							showCancelButton = true
 						}, title)
-					// winforms dialog properties
-					{Width = 620, Height = 550}, doWhat, doWhenMainActionFalse);
+					{Width = 620, Height = 550}, // winforms dialog properties
+				doWhat, doWhenMainActionFalse, owner);
 		}
 
 		public static void DoWorkWithProgressDialog(IBloomWebSocketServer socketServer, string socketContext,  Func<Form> makeDialog,

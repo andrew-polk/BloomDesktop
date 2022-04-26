@@ -6,7 +6,10 @@ using System.Text;
 using System.Windows.Forms;
 using Bloom.Api;
 using Bloom.Book;
+using Bloom.MiscUI;
+using Bloom.ToPalaso;
 using Bloom.Utils;
+using Bloom.web;
 using L10NSharp;
 using SIL.IO;
 using SIL.Reporting;
@@ -306,23 +309,28 @@ namespace Bloom.Publish.Video
 		/// <param name="soundLogJson"></param>
 		public void StopRecording(string soundLogJson)
 		{
-			StopRecordingInternal(soundLogJson);
-
 			// Couldn't get this to work. See comment in constructor. If we do get it working,
 			// make sure it gets turned off, however things turn out. Or maybe we can turn it
 			// off much sooner, without waiting for the recording to finish? Waiting until this
 			// point didn't seem to help.
 			//SetThreadDpiAwarenessContext(_originalAwareness);
 
-			// Many early returns in this method, but we always want to close this.
 			Close();
+
+			BrowserProgressDialog.DoWorkWithProgressDialog(_webSocketServer, "Processing Video", (progress, worker) => { 
+				StopRecordingInternal(progress, soundLogJson);
+								
+				return false;
+			}, null, Shell.GetShellOrOtherOpenForm());
 		}
 
-		private void StopRecordingInternal(string soundLogJson)
+		private void StopRecordingInternal(IWebSocketProgress progress, string soundLogJson)
 		{
 			var haveVideo = _codec != Codec.MP3;
 			if (haveVideo)
 			{
+				progress.Message("", "", "Finishing initial video recording");
+
 				// Leaving this in temporarily since there have been reports that the window sometimes doesn't close.
 				Debug.WriteLine("Telling ffmpeg to quit");
 				_ffmpegProcess.StandardInput.WriteLine("q");
@@ -381,6 +389,9 @@ namespace Bloom.Publish.Video
 				_webSocketServer.SendString("recordVideo", "ready", "true");
 				return;
 			}
+
+			progress.Message("", "", "Processing audio");
+
 			// Narration is never truncated, so always has a default endTime.
 			// If the last music ends up not being truncated (unlikely), I think we can let
 			// it play to its natural end. In this case pathologically we might fade some earlier music.
@@ -397,7 +408,7 @@ namespace Bloom.Publish.Video
 			{
 				// for each input,...
 				var result = $"[{index}:a]"; // start with a label which refers to the relevant input stream
-				// if we stopped playback early, we need an argument that will truncate it in the mixer.
+											 // if we stopped playback early, we need an argument that will truncate it in the mixer.
 				if (item.endTime != default(DateTime))
 				{
 					var duration = (item.endTime - item.startTime);
@@ -462,35 +473,42 @@ namespace Bloom.Publish.Video
 					audioArgs =
 						  "-acodec libmp3lame "
 						+ "-b:a 64k ";  // Set the bitrate for the audio stream to 64 kbps
-						// For audio Sample Rate (-ar), I read suggestions to use 44.1 KHz stereo,
-						// unless the input source is 48KHz, in which just use that directly
-						// (for radio-level, you can use 22.05 kHz mono)
-						// I see ffmpeg default produce a lot of 44.1 KHz results, which is perfectly adequate if it keeps up.
-						// Just leaving it as the default unless need shows otherwise
+										// For audio Sample Rate (-ar), I read suggestions to use 44.1 KHz stereo,
+										// unless the input source is 48KHz, in which just use that directly
+										// (for radio-level, you can use 22.05 kHz mono)
+										// I see ffmpeg default produce a lot of 44.1 KHz results, which is perfectly adequate if it keeps up.
+										// Just leaving it as the default unless need shows otherwise
 					break;
 				default:
 					throw new NotImplementedException();
 			}
 
 			var args = ""
-			           + inputs // the audio files are inputs, which may be referred to as [1:a], [2:a], etc.
-			           + (haveVideo ? $"-i \"{_videoOnlyPath}\" " : "") // last input (videoIndex) is the original video (if any)
-			           + "-filter_complex \""// the next bit specifies a filter with multiple inputs
-			           + audioFilters // specifies the inputs to the mixer
-			           // mix those inputs to a single stream called out. Note that, because most of our audio
-					   // streams don't overlap, and the background music volume is presumed to have already
-					   // been suitably adjusted, we do NOT want the default behavior of 'normalizing' volume
-					   // by reducing it to 1/n where n is the total number of input streams.
-			           + mixInputs + $"amix=inputs={soundLog.Length}:normalize=0[out]\" "
-			           // copy the video channel (of input videoIndex) unchanged (if we have video).
+					   + inputs // the audio files are inputs, which may be referred to as [1:a], [2:a], etc.
+					   + (haveVideo ? $"-i \"{_videoOnlyPath}\" " : "") // last input (videoIndex) is the original video (if any)
+					   + "-filter_complex \""// the next bit specifies a filter with multiple inputs
+					   + audioFilters // specifies the inputs to the mixer
+									  // mix those inputs to a single stream called out. Note that, because most of our audio
+									  // streams don't overlap, and the background music volume is presumed to have already
+									  // been suitably adjusted, we do NOT want the default behavior of 'normalizing' volume
+									  // by reducing it to 1/n where n is the total number of input streams.
+					   + mixInputs + $"amix=inputs={soundLog.Length}:normalize=0[out]\" "
+					   // copy the video channel (of input videoIndex) unchanged (if we have video).
 					   // (here 'copy' is a pseudo codec...instead of encoding it in some particular way,
 					   // we just copy the original.
 					   + (haveVideo ? $"-map {videoIndex}:v -vcodec copy " : "")
-					   
-			           + audioArgs
-			           + "-map [out] " // send the output of the audio mix to the output
-			           + finalOutputPath; //and this is where we send it (until the user saves it elsewhere).
-			// Debug.WriteLine("ffmpeg merge args: " + args);
+
+					   + audioArgs
+					   + "-map [out] " // send the output of the audio mix to the output
+					   + finalOutputPath; //and this is where we send it (until the user saves it elsewhere).
+										  // Debug.WriteLine("ffmpeg merge args: " + args);
+
+			if (haveVideo)
+				progress.Message("", "", "Merging audio and video");
+			else
+				progress.Message("", "", "Finalizing audio");
+			System.Threading.Thread.Sleep(5000);
+
 			RunFfmpeg(args);
 			_ffmpegProcess.WaitForExit();
 			var mergeErrors = _errorData.ToString();
@@ -500,16 +518,18 @@ namespace Bloom.Publish.Video
 				_recording = false;
 				return;
 			}
-			//Debug.WriteLine("ffmpeg merge errors:");
-			//Debug.WriteLine( _errorData.ToString());
 			_recording = false;
 			GotFullRecording = true;
 			// Allows the Check and Save buttons to be enabled, now we have something we can play or save.
-			_webSocketServer.SendString("recordVideo","ready", "true");
+			_webSocketServer.SendString("recordVideo", "ready", "true");
 			// Don't think this ever happens now...if we allowed the user to click Save before the recording
 			// was complete, this would be the time to proceed with saving.
 			if (_saveReceived)
+			{
+				progress.Message("", "", "Saving");
 				SaveVideo(); // now we really can.
+			}
+			progress.Message("", "", "Done");
 		}
 
 		private void RunFfmpeg(string args)
