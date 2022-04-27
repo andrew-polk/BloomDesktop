@@ -1055,7 +1055,21 @@ namespace Bloom
 						return;
 					}
 
-					if (OpenCollection(dlg.SelectedPath)) return;
+					if (OpenCollection(dlg.SelectedPath))
+					{
+						var waitTimer = new System.Windows.Forms.Timer { Interval = 1000 };
+						waitTimer.Tick += (sender1, args1) =>
+						{
+							if (Shell.GetShellOrOtherOpenForm() is Shell shell)
+								shell.Focus();
+
+							waitTimer.Stop();
+							waitTimer.Dispose();
+						};
+						waitTimer.Start();
+
+						return;
+					}
 				}
 			}
 		}
