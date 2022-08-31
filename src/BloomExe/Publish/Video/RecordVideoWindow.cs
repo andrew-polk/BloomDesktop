@@ -174,6 +174,8 @@ namespace Bloom.Publish.Video
 
 			_content.Navigate(url, false);
 
+			//_content.NavigateAndWaitTillDone();
+
 			// Couldn't get this to work. See comment in constructor.
 			//_originalAwareness = SetThreadDpiAwarenessContext(ThreadDpiAwareContext.PerMonitorAwareV2);
 			// Extra space we need around the recordable content for title bars etc.
@@ -181,8 +183,11 @@ namespace Bloom.Publish.Video
 			var deltaH = this.Width - _content.Width;
 			// Make the window an appropriate size so the content area gives the resolution we want.
 			// (We've already made an adjustment if the screen isn't that big.)
-			Height = (_shouldRotateBook ? _videoWidth : _videoHeight) + deltaV;
-			Width = (_shouldRotateBook ? _videoHeight: _videoWidth) + deltaH;
+			// ffmpeg will crash with odd width or height
+			//Height = (_shouldRotateBook ? _videoWidth : _videoHeight) + deltaV;
+			//Width = (_shouldRotateBook ? _videoHeight : _videoWidth) + deltaH;
+			Height = NumUtils.GuaranteeEven((_shouldRotateBook ? _videoWidth : _videoHeight) + deltaV, useCeiling: true);
+			Width = NumUtils.GuaranteeEven((_shouldRotateBook ? _videoHeight : _videoWidth) + deltaH, useCeiling: true);
 			// Try to bring the preview up on the same screen as Bloom itself, in the top left so we
 			// have all the space available if we need it.
 			var mainWindow = Application.OpenForms.Cast<Form>().FirstOrDefault(f => f is Shell);
@@ -1073,6 +1078,9 @@ namespace Bloom.Publish.Video
 				var deltaH = proto.Width - proto._content.Width;
 
 				var maxResolution = new Resolution(bounds.Width - deltaH, bounds.Height - deltaV);
+
+				maxResolution.Width = 1281;
+				maxResolution.Height = 720;
 
 				actualResolution = GetBestResolutionForFormat(format, desiredResolution, maxResolution, landscape);
 				if (ShouldRotateBookForRecording(format, landscape, actualResolution, desiredResolution, maxResolution))

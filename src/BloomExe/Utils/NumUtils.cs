@@ -1,7 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
 
 namespace Bloom.Utils
 {
@@ -15,6 +12,15 @@ namespace Bloom.Utils
 		public static bool ApproximatelyEquals(this double num, double other, double delta)
 		{
 			return Math.Abs(num - other) < delta;
+		}
+
+		public static int GuaranteeEven(int num, bool useCeiling = false)
+		{
+			int result = num / 2 * 2;
+
+			if (useCeiling && num != result)
+				return result + 2;
+			return result;
 		}
 	}
 }
