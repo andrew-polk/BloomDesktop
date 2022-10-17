@@ -2,180 +2,178 @@
 <xliff xmlns:sil="http://sil.org/software/XLiff" xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
   <file original="BloomLowPriority.exe" source-language="en" datatype="plaintext" product-version="3.1.000.0" sil:hard-linebreak-replacement="\n" target-language="fr">
     <body>
-      <trans-unit id="Installer.InstallationInProgress" approved="yes">
+      <trans-unit id="Installer.InstallationInProgress">
         <source xml:lang="en">Installing...</source>
+        <target xml:lang="fr">Îñšţàļļîñĝ···</target>
         <note>This isn't used by code, but rather we harvest some of these for use in making the GIF that shows when the software is installing.</note>
-        <note> In English, given the context, just "Installing..." is enough. But your translation can be verbose, like "Software Installation in Progress...".</note>
-        <target xml:lang="fr" state="final">Installation en cours...</target>
       </trans-unit>
-      <trans-unit id="EditTab.Toolbox.TalkingBookTool.ESpeakPreview.ConversionFileUsed" approved="yes">
+      <trans-unit id="EditTab.Toolbox.TalkingBookTool.ESpeakPreview.ConversionFileUsed">
         <source xml:lang="en">Conversion file used:</source>
+        <target xml:lang="fr">Çôñṽéŕšîôñ ƒîļé ûšéð∶</target>
         <note>ID: EditTab.Toolbox.TalkingBookTool.ESpeakPreview.ConversionFileUsed</note>
-        <note>After this text, the program will display the path to the conversion file (the location of the file on this computer). The conversion file specificies a mapping which is used to convert the script for one language into the script for another.</note>
-        <target xml:lang="fr" state="final">Fichier de conversion utilisé:</target>
       </trans-unit>
-      <trans-unit id="EditTab.Toolbox.TalkingBookTool.ESpeakPreview.Error" approved="yes">
+      <trans-unit id="EditTab.Toolbox.TalkingBookTool.ESpeakPreview.Error">
         <source xml:lang="en">eSpeak failed.</source>
+        <target xml:lang="fr">éŠþéàķ ƒàîļéð·</target>
         <note>ID: EditTab.Toolbox.TalkingBookTool.ESpeakPreview.Error</note>
-        <note>This text is shown if an error occurred while running eSpeak. eSpeak is a piece of software that this program uses to do text-to-speech (have the computer read text out loud).</note>
-        <target xml:lang="fr" state="final">eSpeak a échoué.</target>
       </trans-unit>
-      <trans-unit id="EditTab.Toolbox.TalkingBookTool.ESpeakPreview.LanguageUsed" approved="yes">
+      <trans-unit id="EditTab.Toolbox.TalkingBookTool.ESpeakPreview.LanguageUsed">
         <source xml:lang="en">eSpeak language:</source>
+        <target xml:lang="fr">éŠþéàķ ļàñĝûàĝé∶</target>
         <note>ID: EditTab.Toolbox.TalkingBookTool.ESpeakPreview.LanguageUsed</note>
-        <note>After this text, the program will display the language code of the language settings that eSpeak used. eSpeak is a piece of software that this program uses to do text-to-speech (have the computer read text out loud).</note>
-        <target xml:lang="fr" state="final">Langue eSpeak:</target>
       </trans-unit>
-      <trans-unit id="EditTab.Toolbox.TalkingBookTool.ESpeakPreview.ResultOfOrthographyConversion" approved="yes">
+      <trans-unit id="EditTab.Toolbox.TalkingBookTool.ESpeakPreview.ResultOfOrthographyConversion">
         <source xml:lang="en">Result of orthography conversion:</source>
+        <target xml:lang="fr">Ŕéšûļţ ôƒ ôŕţĥôĝŕàþĥý çôñṽéŕšîôñ∶</target>
         <note>ID: EditTab.Toolbox.TalkingBookTool.ESpeakPreview.ResultOfOrthographyConversion</note>
-        <note>After this text, the program will display the text of the current text box after being converted into the script of another language using the settings in the conversion file.</note>
-        <target xml:lang="fr" state="final">Suite de la conversion orthographique:</target>
       </trans-unit>
-      <trans-unit id="OpenCreateCloneControl.InZipFileMessage" approved="yes">
+      <trans-unit id="OpenCreateCloneControl.InZipFileMessage">
         <source xml:lang="en">It looks like you are trying to open a Bloom Collection from inside of a ZIP file. You need to first unzip the ZIP file, and then open the collection.</source>
+        <target xml:lang="fr">Îţ ļôôķš ļîķé ýôû àŕé ţŕýîñĝ ţô ôþéñ à Ɓļôôɱ Çôļļéçţîôñ ƒŕôɱ îñšîðé ôƒ à ŽÎÞ ƒîļé· Ýôû ñééð ţô ƒîŕšţ ûñžîþ ţĥé ŽÎÞ ƒîļé، àñð ţĥéñ ôþéñ ţĥé çôļļéçţîôñ·</target>
         <note>ID: OpenCreateCloneControl.InZipFileMessage</note>
-        <target xml:lang="fr" state="final">On dirait que vous essayez d'ouvrir une Collection Bloom à l'intérieur d'un fichier ZIP. Vous devez d'abord décompresser le fichier ZIP, puis ouvrir la collection.</target>
       </trans-unit>
-      <trans-unit id="PublishTab.RecordVideo.NoAudioInVideo" approved="yes">
+      <trans-unit id="PublishTab.Android.BulkBookshelfColor" sil:dynamic="true">
+        <source xml:lang="en">Bookshelf Color</source>
+        <target xml:lang="fr">Ɓôôķšĥéļƒ Çôļôŕ</target>
+        <note>ID: PublishTab.Android.BulkBookshelfColor</note>
+      </trans-unit>
+      <trans-unit id="PublishTab.RecordVideo.NoAudioInVideo">
         <source xml:lang="en">Currently, Bloom does not support including audio from Sign Language videos in video output.</source>
+        <target xml:lang="fr">Çûŕŕéñţļý، Ɓļôôɱ ðôéš ñôţ šûþþôŕţ îñçļûðîñĝ àûðîô ƒŕôɱ Šîĝñ Ļàñĝûàĝé ṽîðéôš îñ ṽîðéô ôûţþûţ·</target>
         <note>ID: PublishTab.RecordVideo.NoAudioInVideo</note>
-        <target xml:lang="fr" state="final">Pour le moment, Bloom ne prend pas en charge l'inclusion de l'audio des vidéos en Langue des Signes dans la sortie vidéo.</target>
       </trans-unit>
-      <trans-unit id="PublishTab.Upload.CheckEmailFailed" approved="yes">
+      <trans-unit id="PublishTab.Upload.CheckEmailFailed">
         <source xml:lang="en">Bloom needs to verify your email, but our attempt to resend the request failed, possibly because you made too many requests too close together. Please check your email, and if you can't find the message, try again later.</source>
+        <target xml:lang="fr">Ɓļôôɱ ñééðš ţô ṽéŕîƒý ýôûŕ éɱàîļ، ƀûţ ôûŕ àţţéɱþţ ţô ŕéšéñð ţĥé ŕéǫûéšţ ƒàîļéð، þôššîƀļý ƀéçàûšé ýôû ɱàðé ţôô ɱàñý ŕéǫûéšţš ţôô çļôšé ţôĝéţĥéŕ· Þļéàšé çĥéçķ ýôûŕ éɱàîļ، àñð îƒ ýôû çàñ'ţ ƒîñð ţĥé ɱéššàĝé، ţŕý àĝàîñ ļàţéŕ·</target>
         <note>ID: PublishTab.Upload.CheckEmailFailed</note>
-        <target xml:lang="fr" state="final">Bloom doit vérifier votre courriel, mais notre tentative de renvoyer la demande a échoué, peut-être parce que vous avez fait trop de demandes trop rapprochées. Veuillez vérifier vos courriels et, si vous ne trouvez pas le message, réessayez plus tard.</target>
       </trans-unit>
-      <trans-unit id="Settings.Enterprise.Community" approved="yes">
+      <trans-unit id="Settings.Enterprise.Community">
         <source xml:lang="en">Funded by the local community only</source>
+        <target xml:lang="fr">Ƒûñðéð ƀý ţĥé ļôçàļ çôɱɱûñîţý ôñļý</target>
         <note>ID: Settings.Enterprise.Community</note>
-        <target xml:lang="fr" state="final">Financé uniquement par la communauté locale</target>
       </trans-unit>
-      <trans-unit id="Settings.Enterprise.CheckUpdates" approved="yes">
+      <trans-unit id="Settings.Enterprise.CheckUpdates">
         <source xml:lang="en">Check for updates</source>
+        <target xml:lang="fr">Çĥéçķ ƒôŕ ûþðàţéš</target>
         <note>ID: Settings.Enterprise.CheckUpdates</note>
-        <target xml:lang="fr" state="final">Rechercher des mises à jour</target>
       </trans-unit>
-      <trans-unit id="Settings.Enterprise.Expiration" approved="yes">
+      <trans-unit id="Settings.Enterprise.Expiration">
         <source xml:lang="en">Expires:</source>
+        <target xml:lang="fr">Éẋþîŕéš∶</target>
         <note>ID: Settings.Enterprise.Expiration</note>
-        <target xml:lang="fr" state="final">Expire le:</target>
       </trans-unit>
-      <trans-unit id="Settings.Enterprise.Expired" approved="yes">
+      <trans-unit id="Settings.Enterprise.Expired">
         <source xml:lang="en">That code has expired.</source>
+        <target xml:lang="fr">Ţĥàţ çôðé ĥàš éẋþîŕéð·</target>
         <note>ID: Settings.Enterprise.Expired</note>
-        <target xml:lang="fr" state="final">Ce code a expiré.</target>
       </trans-unit>
-      <trans-unit id="Settings.Enterprise.Incomplete" approved="yes">
+      <trans-unit id="Settings.Enterprise.Incomplete">
         <source xml:lang="en"> The code should look like SOMENAME-123456-7890</source>
+        <target xml:lang="fr"> Ţĥé çôðé šĥôûļð ļôôķ ļîķé ŠÔṀÉÑÀṀÉ‐①②③④⑤⑥‐⑦⑧⑨ⓞ</target>
         <note>ID: Settings.Enterprise.Incomplete</note>
-        <target xml:lang="fr" state="final"> Le code devrait ressembler à NOMQUELCONQUE-123456-7890</target>
       </trans-unit>
-      <trans-unit id="Settings.Enterprise.LearnMore" approved="yes">
+      <trans-unit id="Settings.Enterprise.LearnMore">
         <source xml:lang="en">Learn More</source>
+        <target xml:lang="fr">Ļéàŕñ Ṁôŕé</target>
         <note>ID: Settings.Enterprise.LearnMore</note>
-        <target xml:lang="fr" state="final">En savoir plus</target>
       </trans-unit>
-      <trans-unit id="Settings.Enterprise.Overview" approved="yes">
+      <trans-unit id="Settings.Enterprise.Overview">
         <source xml:lang="en">
             Bloom Enterprise adds features and services that are important for publishers, governments, and international organizations. This paid subscription meets their unique needs while supporting the development and user support of Bloom for the community at large.
         </source>
-        <note>ID: Settings.Enterprise.Overview</note>
-        <target xml:lang="fr" state="final">
-            Bloom Enterprise ajoute des fonctionnalités et des services importants pour les éditeurs, les gouvernements et les organisations internationales. Cet abonnement payant répond à leurs besoins uniques tout en soutenant le développement de Bloom et le support offert à toute la communauté d'utilisateurs.
+        <target xml:lang="fr">
+            Ɓļôôɱ Éñţéŕþŕîšé àððš ƒéàţûŕéš àñð šéŕṽîçéš ţĥàţ àŕé îɱþôŕţàñţ ƒôŕ þûƀļîšĥéŕš، ĝôṽéŕñɱéñţš، àñð îñţéŕñàţîôñàļ ôŕĝàñîžàţîôñš· Ţĥîš þàîð šûƀšçŕîþţîôñ ɱééţš ţĥéîŕ ûñîǫûé ñééðš ŵĥîļé šûþþôŕţîñĝ ţĥé ðéṽéļôþɱéñţ àñð ûšéŕ šûþþôŕţ ôƒ Ɓļôôɱ ƒôŕ ţĥé çôɱɱûñîţý àţ ļàŕĝé·
         </target>
+        <note>ID: Settings.Enterprise.Overview</note>
       </trans-unit>
-      <trans-unit id="Settings.Enterprise.None" approved="yes">
+      <trans-unit id="Settings.Enterprise.None">
         <source xml:lang="en">None. Enterprise features will be unavailable.</source>
+        <target xml:lang="fr">Ñôñé· Éñţéŕþŕîšé ƒéàţûŕéš ŵîļļ ƀé ûñàṽàîļàƀļé·</target>
         <note>ID: Settings.Enterprise.None</note>
-        <target xml:lang="fr" state="final">Aucun. Bloom ne montrera pas les fonctionnalités de l'abonnement Entreprise.</target>
       </trans-unit>
-      <trans-unit id="Settings.Enterprise.NeedsCode" approved="yes">
+      <trans-unit id="Settings.Enterprise.NeedsCode">
         <source xml:lang="en">In an older version of Bloom, this project used **%0**. To continue to use this you will need to enter a current subscription code. Codes for SIL brandings can be found [here](%1). For other subscriptions, contact your project administrator.</source>
+        <target xml:lang="fr">Îñ àñ ôļðéŕ ṽéŕšîôñ ôƒ Ɓļôôɱ، ţĥîš þŕôĵéçţ ûšéð ⁎⁎%0⁎⁎· Ţô çôñţîñûé ţô ûšé ţĥîš ýôû ŵîļļ ñééð ţô éñţéŕ à çûŕŕéñţ šûƀšçŕîþţîôñ çôðé· Çôðéš ƒôŕ ŠÎĻ ƀŕàñðîñĝš çàñ ƀé ƒôûñð [here](%1)· Ƒôŕ ôţĥéŕ šûƀšçŕîþţîôñš، çôñţàçţ ýôûŕ þŕôĵéçţ àðɱîñîšţŕàţôŕ·</target>
         <note>ID: Settings.Enterprise.NeedsCode</note>
-        <note>%0 will be replaced with the name of the branding. Keep surrounding **...**. [here](%1) will become a hot link; %1 will not be seen, but will be the URL for the destination page. Translate "here" and keep the [](%1) around it.</note>
-        <target xml:lang="fr" state="final">Dans une version antérieure de Bloom, ce projet utilisait **%0**. Pour continuer à l'utiliser, il faut saisir un code d'abonnement actuel. On peut retrouver les codes pour les marques SIL [here](%1) Pour d'autres abonnements, veuillez contacter votre administrateur de projet.</target>
       </trans-unit>
-      <trans-unit id="Settings.Enterprise.NotValid" approved="yes">
+      <trans-unit id="Settings.Enterprise.NotValid">
         <source xml:lang="en">That code appears to be incorrect.</source>
+        <target xml:lang="fr">Ţĥàţ çôðé àþþéàŕš ţô ƀé îñçôŕŕéçţ·</target>
         <note>ID: Settings.Enterprise.NotValid</note>
-        <target xml:lang="fr" state="final">Ce code semble être incorrect.</target>
       </trans-unit>
-      <trans-unit id="Settings.Enterprise.Status" approved="yes">
+      <trans-unit id="Settings.Enterprise.Status">
         <source xml:lang="en">Bloom Enterprise Status</source>
+        <target xml:lang="fr">Ɓļôôɱ Éñţéŕþŕîšé Šţàţûš</target>
         <note>ID: Settings.Enterprise.Status</note>
-        <target xml:lang="fr" state="final">Statut Bloom Enterprise</target>
       </trans-unit>
-      <trans-unit id="Settings.Enterprise.Subscription" approved="yes">
+      <trans-unit id="Settings.Enterprise.Subscription">
         <source xml:lang="en">Enterprise Subscription</source>
+        <target xml:lang="fr">Éñţéŕþŕîšé Šûƀšçŕîþţîôñ</target>
         <note>ID: Settings.Enterprise.Subscription</note>
-        <target xml:lang="fr" state="final">Abonnement Entreprise</target>
       </trans-unit>
-      <trans-unit id="Settings.Enterprise.SubscriptionCode" approved="yes">
+      <trans-unit id="Settings.Enterprise.SubscriptionCode">
         <source xml:lang="en">Subscription Code:</source>
+        <target xml:lang="fr">Šûƀšçŕîþţîôñ Çôðé∶</target>
         <note>ID: Settings.Enterprise.SubscriptionCode</note>
-        <target xml:lang="fr" state="final">Code d'abonnement:</target>
       </trans-unit>
-      <trans-unit id="Settings.Enterprise.UnknownCode" approved="yes">
+      <trans-unit id="Settings.Enterprise.UnknownCode">
         <source xml:lang="en">This version of Bloom does not have the artwork that goes with that subscription.</source>
+        <target xml:lang="fr">Ţĥîš ṽéŕšîôñ ôƒ Ɓļôôɱ ðôéš ñôţ ĥàṽé ţĥé àŕţŵôŕķ ţĥàţ ĝôéš ŵîţĥ ţĥàţ šûƀšçŕîþţîôñ·</target>
         <note>ID: Settings.Enterprise.UnknownCode</note>
-        <target xml:lang="fr" state="final">Cette version de Bloom ne donne pas accès aux images accompagnant cet abonnement.</target>
       </trans-unit>
-      <trans-unit id="Settings.Enterprise.WhatsThis" approved="yes">
+      <trans-unit id="Settings.Enterprise.WhatsThis">
         <source xml:lang="en">What's This?</source>
+        <target xml:lang="fr">Ŵĥàţ'š Ţĥîš¿</target>
         <note>ID: Settings.Enterprise.WhatsThis</note>
-        <note>A link offering more information about the Funded Local Community Only option</note>
-        <target xml:lang="fr" state="final">Qu'est-ce que c'est?</target>
       </trans-unit>
-      <trans-unit id="Spreadsheet.DataDivConflictWarning" approved="yes">
+      <trans-unit id="Spreadsheet.DataDivConflictWarning">
         <source xml:lang="en">Export warning: Found differing 'src' attribute and element text for data-div element {0}. The 'src' attribute will be ignored.</source>
+        <target xml:lang="fr">Éẋþôŕţ ŵàŕñîñĝ∶ Ƒôûñð ðîƒƒéŕîñĝ 'šŕç' àţţŕîƀûţé àñð éļéɱéñţ ţéẋţ ƒôŕ ðàţà‐ðîṽ éļéɱéñţ {0}· Ţĥé 'šŕç' àţţŕîƀûţé ŵîļļ ƀé îĝñôŕéð·</target>
         <note>ID: Spreadsheet.DataDivConflictWarning</note>
-        <target xml:lang="fr" state="final">Avertissement d'exportation : Des différences trouvées au niveau de l'attribut 'src' et du texte d'élément pour l'élément data-div {0}. On ne va pas tenir compte de l'attribut 'src'.</target>
       </trans-unit>
-      <trans-unit id="Spreadsheet.DataDivImageMultiple" approved="yes">
+      <trans-unit id="Spreadsheet.DataDivImageMultiple">
         <source xml:lang="en">Export warning: Found multiple elements for image element {0}. Only the first will be exported.</source>
+        <target xml:lang="fr">Éẋþôŕţ ŵàŕñîñĝ∶ Ƒôûñð ɱûļţîþļé éļéɱéñţš ƒôŕ îɱàĝé éļéɱéñţ {0}· Ôñļý ţĥé ƒîŕšţ ŵîļļ ƀé éẋþôŕţéð·</target>
         <note>ID: Spreadsheet.DataDivImageMultiple</note>
-        <target xml:lang="fr" state="final">Avertissement d'exportation : On note plusieurs éléments pour l'élément d'image {0}. Seul le premier sera exporté.</target>
       </trans-unit>
-      <trans-unit id="Spreadsheet.ExportFailed" approved="yes">
+      <trans-unit id="Spreadsheet.ExportFailed">
         <source xml:lang="en">Export failed: </source>
+        <target xml:lang="fr">Éẋþôŕţ ƒàîļéð∶ </target>
         <note>ID: Spreadsheet.ExportFailed</note>
-        <target xml:lang="fr" state="final">Echec de l'exportation: </target>
       </trans-unit>
-      <trans-unit id="Spreadsheet.SpreadsheetLocked" approved="yes">
+      <trans-unit id="Spreadsheet.SpreadsheetLocked">
         <source xml:lang="en">Bloom could not write to the spreadsheet because another program has it locked. Do you have it open in another program?</source>
+        <target xml:lang="fr">Ɓļôôɱ çôûļð ñôţ ŵŕîţé ţô ţĥé šþŕéàðšĥééţ ƀéçàûšé àñôţĥéŕ þŕôĝŕàɱ ĥàš îţ ļôçķéð· Ðô ýôû ĥàṽé îţ ôþéñ îñ àñôţĥéŕ þŕôĝŕàɱ¿</target>
         <note>ID: Spreadsheet.SpreadsheetLocked</note>
-        <target xml:lang="fr" state="final">Bloom n'a pas pu écrire dans la feuille de calcul car un autre programme l'a verrouillée. Est-ce que vous l'avez ouverte dans un autre programme?</target>
       </trans-unit>
-      <trans-unit id="Spreadsheet.MissingImage" approved="yes">
+      <trans-unit id="Spreadsheet.MissingImage">
         <source xml:lang="en">Export warning: did not find the image {0}. It will be missing from the export folder.</source>
+        <target xml:lang="fr">Éẋþôŕţ ŵàŕñîñĝ∶ ðîð ñôţ ƒîñð ţĥé îɱàĝé {0}· Îţ ŵîļļ ƀé ɱîššîñĝ ƒŕôɱ ţĥé éẋþôŕţ ƒôļðéŕ·</target>
         <note>ID: Spreadsheet.MissingImage</note>
-        <target xml:lang="fr" state="final">Avertissement d'exportation : on n'a pas trouvé l'image {0}. Elle va manquer dans le dossier d'exportation.</target>
       </trans-unit>
-      <trans-unit id="Spreadsheet.MultipleImageChildren" approved="yes">
+      <trans-unit id="Spreadsheet.MultipleImageChildren">
         <source xml:lang="en">Export warning: Found multiple images in data-book element {0}. Only the first will be exported.</source>
+        <target xml:lang="fr">Éẋþôŕţ ŵàŕñîñĝ∶ Ƒôûñð ɱûļţîþļé îɱàĝéš îñ ðàţà‐ƀôôķ éļéɱéñţ {0}· Ôñļý ţĥé ƒîŕšţ ŵîļļ ƀé éẋþôŕţéð·</target>
         <note>ID: Spreadsheet.MultipleImageChildren</note>
-        <target xml:lang="fr" state="final">Avertissement d'exportation : Plusieurs images trouvées dans l'élément du data-book {0}. Seule la première sera exportée.</target>
       </trans-unit>
-      <trans-unit id="Spreadsheet.Overwrite" approved="yes">
+      <trans-unit id="Spreadsheet.Overwrite">
         <source xml:lang="en">You are about to replace the existing folder named {0}</source>
+        <target xml:lang="fr">Ýôû àŕé àƀôûţ ţô ŕéþļàçé ţĥé éẋîšţîñĝ ƒôļðéŕ ñàɱéð {0}</target>
         <note>ID: Spreadsheet.Overwrite</note>
-        <target xml:lang="fr" state="final">Vous êtes sur le point de remplacer le dossier existant nommé {0}</target>
       </trans-unit>
       <trans-unit id="Spreadsheet.OverwriteBook">
         <source xml:lang="en">The folder named {0} already exists and looks like it might be a Bloom book folder!</source>
+        <target xml:lang="fr">Ţĥé ƒôļðéŕ ñàɱéð {0} àļŕéàðý éẋîšţš àñð ļôôķš ļîķé îţ ɱîĝĥţ ƀé à Ɓļôôɱ ƀôôķ ƒôļðéŕ¡</target>
         <note>ID: Spreadsheet.OverwriteBook</note>
-        <target xml:lang="fr" state="translated">Le dossier nommé {0} existe déjà et semble être un dossier Bloom !</target>
       </trans-unit>
-      <trans-unit id="Spreadsheet.WriteFailed" approved="yes">
+      <trans-unit id="Spreadsheet.WriteFailed">
         <source xml:lang="en">Bloom had problems writing files to that location ({0}). Check that you have permission to write there.</source>
+        <target xml:lang="fr">Ɓļôôɱ ĥàð þŕôƀļéɱš ŵŕîţîñĝ ƒîļéš ţô ţĥàţ ļôçàţîôñ ({0})· Çĥéçķ ţĥàţ ýôû ĥàṽé þéŕɱîššîôñ ţô ŵŕîţé ţĥéŕé·</target>
         <note>ID: Spreadsheet.WriteFailed</note>
-        <target xml:lang="fr" state="final">Bloom a eu des problèmes pour écrire des fichiers à cet emplacement ({0}). Vérifiez que vous avez la permission d'écrire à cet endroit.</target>
       </trans-unit>
-      <trans-unit id="Activity.Editing.MultipleChoice.CorrectAnswer" approved="yes">
+      <trans-unit id="Activity.Editing.MultipleChoice.CorrectAnswer">
         <source xml:lang="en">Put the correct answer in this button. Bloom will randomize the order later.</source>
-        <target xml:lang="fr" state="final">Insérer la bonne réponse dans ce bouton. Bloom va aléatoirer l'ordre plus tard.</target>
+        <target xml:lang="fr">Þûţ ţĥé çôŕŕéçţ àñšŵéŕ îñ ţĥîš ƀûţţôñ· Ɓļôôɱ ŵîļļ ŕàñðôɱîžé ţĥé ôŕðéŕ ļàţéŕ·</target>
       </trans-unit>
     </body>
   </file>

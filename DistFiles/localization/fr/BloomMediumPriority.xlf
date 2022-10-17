@@ -5,22 +5,35 @@
       <note>We are in the process of moving strings from Bloom.xlf to BloomMediumPriority.xlf and BloomLowPriority.xlf while trying very hard to preserve translations and approval status.</note>
     </header>
     <body>
-      <trans-unit id="ReaderSetup.SentencePunctuation.Header" sil:dynamic="true" approved="yes">
+      <trans-unit id="EditTab.Toolbox.OverlayTool.KeyHints.Drag" sil:dynamic="true">
+        <source xml:lang="en">drag</source>
+        <target xml:lang="fr">ðŕàĝ</target>
+        <note>ID: EditTab.Toolbox.OverlayTool.KeyHints.Drag</note>
+      </trans-unit>
+      <trans-unit id="EditTab.Toolbox.OverlayTool.KeyHints.Resize" sil:dynamic="true">
+        <source xml:lang="en">resize</source>
+        <target xml:lang="fr">ŕéšîžé</target>
+        <note>ID: EditTab.Toolbox.OverlayTool.KeyHints.Resize</note>
+      </trans-unit>
+      <trans-unit id="EditTab.Toolbox.OverlayTool.KeyHints.Move" sil:dynamic="true">
+        <source xml:lang="en">move</source>
+        <target xml:lang="fr">ɱôṽé</target>
+        <note>ID: EditTab.Toolbox.OverlayTool.KeyHints.Move</note>
+      </trans-unit>
+      <trans-unit id="ReaderSetup.SentencePunctuation.Header" sil:dynamic="true">
         <source xml:lang="en">Special Sentence-Ending Punctuation</source>
+        <target xml:lang="fr">Šþéçîàļ Šéñţéñçé‐Éñðîñĝ Þûñçţûàţîôñ</target>
         <note>ID: ReaderSetup.SentencePunctuation.Header</note>
-        <target xml:lang="fr" state="final">Ponctuation particulière en fin de phrase</target>
       </trans-unit>
-      <trans-unit id="PublishTab.RecordVideo.NotOnLinux" sil:dynamic="true" approved="yes">
+      <trans-unit id="PublishTab.RecordVideo.NotOnLinux" sil:dynamic="true">
         <source xml:lang="en">Not available on Linux</source>
+        <target xml:lang="fr">Ñôţ àṽàîļàƀļé ôñ Ļîñûẋ</target>
         <note>ID: PublishTab.RecordVideo.NotOnLinux</note>
-        <note>"Linux" is an operating system name which may not translate.</note>
-        <target xml:lang="fr" state="final">Non disponible sur Linux</target>
       </trans-unit>
-      <trans-unit id="PublishTab.RecordVideo.ApologiesForNoLinux" sil:dynamic="true" approved="yes">
+      <trans-unit id="PublishTab.RecordVideo.ApologiesForNoLinux" sil:dynamic="true">
         <source xml:lang="en">This feature is available only on the Windows version of Bloom. We apologize for the inconvenience.</source>
+        <target xml:lang="fr">Ţĥîš ƒéàţûŕé îš àṽàîļàƀļé ôñļý ôñ ţĥé Ŵîñðôŵš ṽéŕšîôñ ôƒ Ɓļôôɱ· Ŵé àþôļôĝîžé ƒôŕ ţĥé îñçôñṽéñîéñçé·</target>
         <note>ID: PublishTab.RecordVideo.ApologiesForNoLinux</note>
-        <note>"Windows" and "Linux" are operating system names which may not translate.</note>
-        <target xml:lang="fr" state="final">Cette fonctionnalité n'est disponible que sur la version Windows de Bloom. Nous nous excusons pour le désagrément.</target>
       </trans-unit>
     </body>
   </file>

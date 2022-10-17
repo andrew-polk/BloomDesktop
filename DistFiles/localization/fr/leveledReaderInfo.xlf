@@ -2,122 +2,122 @@
 <xliff xmlns:html="http://www.w3.org/TR/html" xmlns:sil="http://sil.org/software/XLiff" xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
   <file original="leveledReaderInfo-en.html" datatype="html" source-language="en" target-language="fr">
     <body>
-      <trans-unit id="leveled.reader.vocabulary" approved="yes">
+      <trans-unit id="leveled.reader.vocabulary">
         <source xml:lang="en">Vocabulary</source>
-        <target xml:lang="fr" state="final">Vocabulaire</target>
+        <target xml:lang="fr">Ṽôçàƀûļàŕý</target>
         <note>ID: leveled.reader.vocabulary</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.start.simple" approved="yes">
+      <trans-unit id="leveled.reader.start.simple">
         <source xml:lang="en">At beginning levels, use simple words that are familiar to children. If it is possible in your language, use words with only one syllable. As children move up to higher levels, you can begin to use words with more syllables. You can begin to use less familiar words. Children should be able to guess the meaning of these less familiar words from the context of the surrounding words and sentences, as well as from the illustrations.</source>
-        <target xml:lang="fr" state="final">Pour les grands débutants, employez des mots simples, bien connus des enfants. Dans la mesure du possible, employez des monosyllabes. Au fur et à mesure que les enfants progressent, utilisez des mots de plusieurs syllabes. Vous pouvez commencer à employer des termes moins connus. Les enfants doivent pouvoir deviner le sens de ces derniers grâce aux autres mots et phrases du contexte ainsi que grâce aux images.</target>
+        <target xml:lang="fr">Àţ ƀéĝîññîñĝ ļéṽéļš، ûšé šîɱþļé ŵôŕðš ţĥàţ àŕé ƒàɱîļîàŕ ţô çĥîļðŕéñ· Îƒ îţ îš þôššîƀļé îñ ýôûŕ ļàñĝûàĝé، ûšé ŵôŕðš ŵîţĥ ôñļý ôñé šýļļàƀļé· Àš çĥîļðŕéñ ɱôṽé ûþ ţô ĥîĝĥéŕ ļéṽéļš، ýôû çàñ ƀéĝîñ ţô ûšé ŵôŕðš ŵîţĥ ɱôŕé šýļļàƀļéš· Ýôû çàñ ƀéĝîñ ţô ûšé ļéšš ƒàɱîļîàŕ ŵôŕðš· Çĥîļðŕéñ šĥôûļð ƀé àƀļé ţô ĝûéšš ţĥé ɱéàñîñĝ ôƒ ţĥéšé ļéšš ƒàɱîļîàŕ ŵôŕðš ƒŕôɱ ţĥé çôñţéẋţ ôƒ ţĥé šûŕŕôûñðîñĝ ŵôŕðš àñð šéñţéñçéš، àš ŵéļļ àš ƒŕôɱ ţĥé îļļûšţŕàţîôñš·</target>
         <note>ID: leveled.reader.start.simple</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.formatting" approved="yes">
+      <trans-unit id="leveled.reader.formatting">
         <source xml:lang="en">Formatting</source>
-        <target xml:lang="fr" state="final">Mise en forme</target>
+        <target xml:lang="fr">Ƒôŕɱàţţîñĝ</target>
         <note>ID: leveled.reader.formatting</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.start.large" approved="yes">
+      <trans-unit id="leveled.reader.start.large">
         <source xml:lang="en">Beginner readers will benefit from a larger font with clear spacing between words. Having the words or sentences in the same location on each page is also helpful. As readers progress to higher levels, font size and spacing will decrease and sentences can appear in different locations on the page.</source>
-        <target xml:lang="fr" state="final">Pour les livres destinés aux grands débutants, il vaut mieux employer de gros caractères et un large espacement entre les mots. Il est également préférable de disposer les mots ou les phrases au même endroit sur chaque page. Au fur et à mesure que les livres de lecture deviennent plus difficiles, la taille de la police et l'espacement diminueront et les phrases figureront à différents endroits sur la page.</target>
+        <target xml:lang="fr">Ɓéĝîññéŕ ŕéàðéŕš ŵîļļ ƀéñéƒîţ ƒŕôɱ à ļàŕĝéŕ ƒôñţ ŵîţĥ çļéàŕ šþàçîñĝ ƀéţŵééñ ŵôŕðš· Ĥàṽîñĝ ţĥé ŵôŕðš ôŕ šéñţéñçéš îñ ţĥé šàɱé ļôçàţîôñ ôñ éàçĥ þàĝé îš àļšô ĥéļþƒûļ· Àš ŕéàðéŕš þŕôĝŕéšš ţô ĥîĝĥéŕ ļéṽéļš، ƒôñţ šîžé àñð šþàçîñĝ ŵîļļ ðéçŕéàšé àñð šéñţéñçéš çàñ àþþéàŕ îñ ðîƒƒéŕéñţ ļôçàţîôñš ôñ ţĥé þàĝé·</target>
         <note>ID: leveled.reader.start.large</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.increase.sizes" approved="yes">
+      <trans-unit id="leveled.reader.increase.sizes">
         <source xml:lang="en">To increase the font size, line-spacing, and word-spacing in Bloom, click in a text box and then on the grey "cog" icon in the lower left-hand corner. If you do this and then make a template book, books made with that template will also use those font settings.</source>
-        <target xml:lang="fr" state="final">Pour augmenter la taille de la police, l'interligne et l'espacement entre les mots dans Bloom, cliquez sur une zone de texte, puis sur l'icône représentant une roue dentée grise dans le coin inférieur gauche. Si après avoir fait cela, vous créez un modèle, tous les livres réalisés à partir de ce modèle utiliseront ces mêmes paramètres.</target>
+        <target xml:lang="fr">Ţô îñçŕéàšé ţĥé ƒôñţ šîžé، ļîñé‐šþàçîñĝ، àñð ŵôŕð‐šþàçîñĝ îñ Ɓļôôɱ، çļîçķ îñ à ţéẋţ ƀôẋ àñð ţĥéñ ôñ ţĥé ĝŕéý "çôĝ" îçôñ îñ ţĥé ļôŵéŕ ļéƒţ‐ĥàñð çôŕñéŕ· Îƒ ýôû ðô ţĥîš àñð ţĥéñ ɱàķé à ţéɱþļàţé ƀôôķ، ƀôôķš ɱàðé ŵîţĥ ţĥàţ ţéɱþļàţé ŵîļļ àļšô ûšé ţĥôšé ƒôñţ šéţţîñĝš·</target>
         <note>ID: leveled.reader.increase.sizes</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.predictability" approved="yes">
+      <trans-unit id="leveled.reader.predictability">
         <source xml:lang="en">Predictability</source>
-        <target xml:lang="fr" state="final">Prévisibilité</target>
+        <target xml:lang="fr">Þŕéðîçţàƀîļîţý</target>
         <note>ID: leveled.reader.predictability</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.repeat.patterns" approved="yes">
+      <trans-unit id="leveled.reader.repeat.patterns">
         <source xml:lang="en"><g id="genid-1" ctype="x-html-em">Predictability</g> in a text means that the reader can guess what would come next. You can increase predictability by using repeated patterns. Here are some patterns you can use:</source>
-        <target xml:lang="fr" state="final">La <g id="genid-1" ctype="x-html-em">Prévisibilité</g> d'un texte signifie que le lecteur peut deviner la suite du récit. Il est possible de rendre un texte plus prévisible en utilisant certaines techniques. Parmi ces techniques :</target>
+        <target xml:lang="fr"><g id="genid-1" ctype="x-html-em">Þŕéðîçţàƀîļîţý</g> îñ à ţéẋţ ɱéàñš ţĥàţ ţĥé ŕéàðéŕ çàñ ĝûéšš ŵĥàţ ŵôûļð çôɱé ñéẋţ· Ýôû çàñ îñçŕéàšé þŕéðîçţàƀîļîţý ƀý ûšîñĝ ŕéþéàţéð þàţţéŕñš· Ĥéŕé àŕé šôɱé þàţţéŕñš ýôû çàñ ûšé∶</target>
         <note>ID: leveled.reader.repeat.patterns</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.repetition" approved="yes">
+      <trans-unit id="leveled.reader.repetition">
         <source xml:lang="en">Repetition - repeating parts of the text, for example, using the same sentence with each page and just changing one word in the sentence</source>
-        <target xml:lang="fr" state="final">La répétition - c'est-à-dire, répéter des parties du texte, par exemple, utiliser une même phrase sur chaque page en modifiant un seul mot</target>
+        <target xml:lang="fr">Ŕéþéţîţîôñ ‐ ŕéþéàţîñĝ þàŕţš ôƒ ţĥé ţéẋţ، ƒôŕ éẋàɱþļé، ûšîñĝ ţĥé šàɱé šéñţéñçé ŵîţĥ éàçĥ þàĝé àñð ĵûšţ çĥàñĝîñĝ ôñé ŵôŕð îñ ţĥé šéñţéñçé</target>
         <note>ID: leveled.reader.repetition</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.sequencing" approved="yes">
+      <trans-unit id="leveled.reader.sequencing">
         <source xml:lang="en">Sequencing - a story with a known sequence such as the days of the week or that uses numbers in a pattern</source>
-        <target xml:lang="fr" state="final">Les successions : récit dont la structure comporte une succession connue telles que les jours de la semaine ou des chiffres</target>
+        <target xml:lang="fr">Šéǫûéñçîñĝ ‐ à šţôŕý ŵîţĥ à ķñôŵñ šéǫûéñçé šûçĥ àš ţĥé ðàýš ôƒ ţĥé ŵééķ ôŕ ţĥàţ ûšéš ñûɱƀéŕš îñ à þàţţéŕñ</target>
         <note>ID: leveled.reader.sequencing</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.building.sequence" approved="yes">
+      <trans-unit id="leveled.reader.building.sequence">
         <source xml:lang="en">Building Sequence - a story with a pattern that is repeated and added to with each new page</source>
-        <target xml:lang="fr" state="final">Succession structurante : récit qui comporte la répétition d'une même structure à laquelle s'ajoute à chaque page un nouvel élément</target>
+        <target xml:lang="fr">Ɓûîļðîñĝ Šéǫûéñçé ‐ à šţôŕý ŵîţĥ à þàţţéŕñ ţĥàţ îš ŕéþéàţéð àñð àððéð ţô ŵîţĥ éàçĥ ñéŵ þàĝé</target>
         <note>ID: leveled.reader.building.sequence</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.rhyme" approved="yes">
+      <trans-unit id="leveled.reader.rhyme">
         <source xml:lang="en">Rhyme - a story with a pattern or sequence that also includes rhyme. For example:
         <g id="genid-2" ctype="x-html-blockquote" html:class="poetry"><g id="genid-3" ctype="x-html-pre">Brown Bear, Brown Bear, What do you see?
 I see a red bird looking at me.
 Red Bird, Red Bird, What do you see?
 I see a yellow duck looking at me.
 Yellow Duck, Yellow Duck, What do you see?</g><g id="genid-4" ctype="x-html-div" html:class="author">- Bill Martin, Jr. and Eric Carle</g></g></source>
-        <target xml:lang="fr" state="final">Les poésie : histoire dont la structure comporte des rimes, par exemple :
+        <target xml:lang="fr">Ŕĥýɱé ‐ à šţôŕý ŵîţĥ à þàţţéŕñ ôŕ šéǫûéñçé ţĥàţ àļšô îñçļûðéš ŕĥýɱé· Ƒôŕ éẋàɱþļé∶
         <g id="genid-2" ctype="x-html-blockquote" html:class="poetry">
-          <g id="genid-3" ctype="x-html-pre">Ourson, ourson, qu'est-ce que tu vois ?
-Je vois un rouge-gorge tout près de moi.
-Rouge-gorge, rouge-gorge, qu'est-ce que tu vois ?
-Je vois un canard tout près de moi.
-Canard, canard, qu'est-ce que tu vois ?</g>
-           <g id="genid-4" ctype="x-html-div" html:class="author">-adaptation d'un texte de Bill Martin, Jr. and Eric Carle</g>
-         </g></target>
+          <g id="genid-3" ctype="x-html-pre">Ɓŕôŵñ Ɓéàŕ، Ɓŕôŵñ Ɓéàŕ، Ŵĥàţ ðô ýôû šéé¿
+Î šéé à ŕéð ƀîŕð ļôôķîñĝ àţ ɱé·
+Ŕéð Ɓîŕð، Ŕéð Ɓîŕð، Ŵĥàţ ðô ýôû šéé¿
+Î šéé à ýéļļôŵ ðûçķ ļôôķîñĝ àţ ɱé·
+Ýéļļôŵ Ðûçķ، Ýéļļôŵ Ðûçķ، Ŵĥàţ ðô ýôû šéé¿</g>
+          <g id="genid-4" ctype="x-html-div" html:class="author">‐ Ɓîļļ Ṁàŕţîñ، Ĵŕ· àñð Éŕîç Çàŕļé</g>
+        </g></target>
         <note>ID: leveled.reader.rhyme</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.illustrations" approved="yes">
+      <trans-unit id="leveled.reader.illustrations">
         <source xml:lang="en">Illustration Support</source>
-        <target xml:lang="fr" state="final">Aide pour les images</target>
+        <target xml:lang="fr">Îļļûšţŕàţîôñ Šûþþôŕţ</target>
         <note>ID: leveled.reader.illustrations</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.illustrations.help" approved="yes">
+      <trans-unit id="leveled.reader.illustrations.help">
         <source xml:lang="en">Illustrations provide support to the story. Illustrations relate to the story in different ways at different <g id="genid-5" ctype="x-html-em">levels</g> and for different types of readers (see below). Remember that in many cultures that don't have a lot of printed material around, complex pictures may be difficult to understand.</source>
-        <target xml:lang="fr" state="final">Les images facilitent la compréhension du récit. Elles entretiennent des liens de différentes natures au récit, en fonction des <g id="genid-5" ctype="x-html-em">niveaux</g> et des catégories de lecteurs (cf. ci-dessous). Rappelez-vous que dans beaucoup de cultures où il y a peu d'écrits, les gens peuvent avoir du mal à comprendre des images complexes.</target>
+        <target xml:lang="fr">Îļļûšţŕàţîôñš þŕôṽîðé šûþþôŕţ ţô ţĥé šţôŕý· Îļļûšţŕàţîôñš ŕéļàţé ţô ţĥé šţôŕý îñ ðîƒƒéŕéñţ ŵàýš àţ ðîƒƒéŕéñţ <g id="genid-5" ctype="x-html-em">ļéṽéļš</g> àñð ƒôŕ ðîƒƒéŕéñţ ţýþéš ôƒ ŕéàðéŕš (šéé ƀéļôŵ)· Ŕéɱéɱƀéŕ ţĥàţ îñ ɱàñý çûļţûŕéš ţĥàţ ðôñ'ţ ĥàṽé à ļôţ ôƒ þŕîñţéð ɱàţéŕîàļ àŕôûñð، çôɱþļéẋ þîçţûŕéš ɱàý ƀé ðîƒƒîçûļţ ţô ûñðéŕšţàñð·</target>
         <note>ID: leveled.reader.illustrations.help</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.illustrations.emergent.reader" approved="yes">
+      <trans-unit id="leveled.reader.illustrations.emergent.reader">
         <source xml:lang="en">For <g id="genid-6" ctype="x-html-strong">Emergent Readers</g> the pictures should closely match the storyline. The reader should be able to predict the story line just by looking at the pictures. The illustrations at this level should be simple.</source>
-        <target xml:lang="fr" state="final">Pour <g id="genid-6" ctype="x-html-strong">les lecteurs grands débutants</g> les images doivent correspondre au récit. Il faut qu'un lecteur qui regarde uniquement les images, arrive à prévoir le déroulement du récit. A ce niveau, les images doivent être simples.</target>
+        <target xml:lang="fr">Ƒôŕ <g id="genid-6" ctype="x-html-strong">Éɱéŕĝéñţ Ŕéàðéŕš</g> ţĥé þîçţûŕéš šĥôûļð çļôšéļý ɱàţçĥ ţĥé šţôŕýļîñé· Ţĥé ŕéàðéŕ šĥôûļð ƀé àƀļé ţô þŕéðîçţ ţĥé šţôŕý ļîñé ĵûšţ ƀý ļôôķîñĝ àţ ţĥé þîçţûŕéš· Ţĥé îļļûšţŕàţîôñš àţ ţĥîš ļéṽéļ šĥôûļð ƀé šîɱþļé·</target>
         <note>ID: leveled.reader.illustrations.emergent.reader</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.illustrations.early.reader" approved="yes">
+      <trans-unit id="leveled.reader.illustrations.early.reader">
         <source xml:lang="en">For <g id="genid-7" ctype="x-html-strong">Early Readers</g> the pictures should offer some support to the story line. As the amount of text increases, the reader is less reliant on the pictures and gets more meaning from the text. The illustrations can be more complex.</source>
-        <target xml:lang="fr" state="final">Pour <g id="genid-7" ctype="x-html-strong">les lecteurs débutants</g> les illustrations doivent aider à comprendre l'histoire. A mesure que la longueur des textes augmente, les lecteurs dépendent moins des illustrations et comprennent de plus en plus le texte lu. Les illustrations peuvent être plus complexes.</target>
+        <target xml:lang="fr">Ƒôŕ <g id="genid-7" ctype="x-html-strong">Éàŕļý Ŕéàðéŕš</g> ţĥé þîçţûŕéš šĥôûļð ôƒƒéŕ šôɱé šûþþôŕţ ţô ţĥé šţôŕý ļîñé· Àš ţĥé àɱôûñţ ôƒ ţéẋţ îñçŕéàšéš، ţĥé ŕéàðéŕ îš ļéšš ŕéļîàñţ ôñ ţĥé þîçţûŕéš àñð ĝéţš ɱôŕé ɱéàñîñĝ ƒŕôɱ ţĥé ţéẋţ· Ţĥé îļļûšţŕàţîôñš çàñ ƀé ɱôŕé çôɱþļéẋ·</target>
         <note>ID: leveled.reader.illustrations.early.reader</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.fluent.reader" approved="yes">
+      <trans-unit id="leveled.reader.fluent.reader">
         <source xml:lang="en">For <g id="genid-8" ctype="x-html-strong">Fluent Readers</g> the pictures should offer little or no support to the story line. The reader relies more on the text than the pictures for meaning. The illustrations can be even more complex.</source>
-        <target xml:lang="fr" state="final">Pour <g id="genid-8" ctype="x-html-strong">; les lecteurs avancés</g> les images ne doivent pas, à elles seules, permettre de comprendre le récit. Le lecteur s'appuie davantage sur le texte que sur les images pour comprendre le récit. Les images peuvent d'ailleurs gagner en complexité.</target>
+        <target xml:lang="fr">Ƒôŕ <g id="genid-8" ctype="x-html-strong">Ƒļûéñţ Ŕéàðéŕš</g> ţĥé þîçţûŕéš šĥôûļð ôƒƒéŕ ļîţţļé ôŕ ñô šûþþôŕţ ţô ţĥé šţôŕý ļîñé· Ţĥé ŕéàðéŕ ŕéļîéš ɱôŕé ôñ ţĥé ţéẋţ ţĥàñ ţĥé þîçţûŕéš ƒôŕ ɱéàñîñĝ· Ţĥé îļļûšţŕàţîôñš çàñ ƀé éṽéñ ɱôŕé çôɱþļéẋ·</target>
         <note>ID: leveled.reader.fluent.reader</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.topic.choice" approved="yes">
+      <trans-unit id="leveled.reader.topic.choice">
         <source xml:lang="en">Choice of Topic</source>
-        <target xml:lang="fr" state="final">Choix de thème</target>
+        <target xml:lang="fr">Çĥôîçé ôƒ Ţôþîç</target>
         <note>ID: leveled.reader.topic.choice</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.topic.choice.discussion" approved="yes">
+      <trans-unit id="leveled.reader.topic.choice.discussion">
         <source xml:lang="en">Books can be on many topics. When developing books for beginning readers, choose topics that are familiar to them. Readers will be eager to read and will read more if they are reading about things they find interesting and familiar. For more experienced readers, topics can include information that the reader is not already familiar with.</source>
-        <target xml:lang="fr" state="final">Les livres peuvent porter sur de nombreux sujets. En rédigeant des livres destinés aux lecteurs débutants, choisissez des thèmes qu'ils connaissent. Ils liront plus volontiers des textes sur des thèmes familiers qu'ils trouvent intéressants. Si les lecteurs sont plus expérimentés, les livres peuvent contenir des informations nouvelles.</target>
+        <target xml:lang="fr">Ɓôôķš çàñ ƀé ôñ ɱàñý ţôþîçš· Ŵĥéñ ðéṽéļôþîñĝ ƀôôķš ƒôŕ ƀéĝîññîñĝ ŕéàðéŕš، çĥôôšé ţôþîçš ţĥàţ àŕé ƒàɱîļîàŕ ţô ţĥéɱ· Ŕéàðéŕš ŵîļļ ƀé éàĝéŕ ţô ŕéàð àñð ŵîļļ ŕéàð ɱôŕé îƒ ţĥéý àŕé ŕéàðîñĝ àƀôûţ ţĥîñĝš ţĥéý ƒîñð îñţéŕéšţîñĝ àñð ƒàɱîļîàŕ· Ƒôŕ ɱôŕé éẋþéŕîéñçéð ŕéàðéŕš، ţôþîçš çàñ îñçļûðé îñƒôŕɱàţîôñ ţĥàţ ţĥé ŕéàðéŕ îš ñôţ àļŕéàðý ƒàɱîļîàŕ ŵîţĥ·</target>
         <note>ID: leveled.reader.topic.choice.discussion</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.topic.choice.emergent.reader" approved="yes">
+      <trans-unit id="leveled.reader.topic.choice.emergent.reader">
         <source xml:lang="en">For <g id="genid-9" ctype="x-html-strong">Emergent Readers</g> the book should be concrete, should focus on one idea/theme, and should be familiar and easy to understand.</source>
-        <target xml:lang="fr" state="final">Pour <g id="genid-9" ctype="x-html-strong">les lecteurs grands débutants</g> le livre doit parler d'un sujet concret et ne comporter qu'une seule idée ou qu'un seul thème. Le sujet doit être connu du lecteur et facile à comprendre.</target>
+        <target xml:lang="fr">Ƒôŕ <g id="genid-9" ctype="x-html-strong">Éɱéŕĝéñţ Ŕéàðéŕš</g> ţĥé ƀôôķ šĥôûļð ƀé çôñçŕéţé، šĥôûļð ƒôçûš ôñ ôñé îðéà/ţĥéɱé، àñð šĥôûļð ƀé ƒàɱîļîàŕ àñð éàšý ţô ûñðéŕšţàñð·</target>
         <note>ID: leveled.reader.topic.choice.emergent.reader</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.topic.choice.early.reader" approved="yes">
+      <trans-unit id="leveled.reader.topic.choice.early.reader">
         <source xml:lang="en">For <g id="genid-10" ctype="x-html-strong">Early Readers</g>, develop a story around a familiar concept but in greater depth.</source>
-        <target xml:lang="fr" state="final">Pour <g id="genid-10" ctype="x-html-strong">les lecteurs débutants</g>, l'histoire portera sur un concept familier, mais sera développée davantage.</target>
+        <target xml:lang="fr">Ƒôŕ <g id="genid-10" ctype="x-html-strong">Éàŕļý Ŕéàðéŕš</g>، ðéṽéļôþ à šţôŕý àŕôûñð à ƒàɱîļîàŕ çôñçéþţ ƀûţ îñ ĝŕéàţéŕ ðéþţĥ·</target>
         <note>ID: leveled.reader.topic.choice.early.reader</note>
       </trans-unit>
-      <trans-unit id="leveled.reader.topic.choice.fluent.reader" approved="yes">
+      <trans-unit id="leveled.reader.topic.choice.fluent.reader">
         <source xml:lang="en">For <g id="genid-11" ctype="x-html-strong">Fluent Readers</g> the concepts can expand beyond what is familiar, be more varied, and be abstract.</source>
-        <target xml:lang="fr" state="final">Pour <g id="genid-11" ctype="x-html-strong">les lecteurs avancés</g> les concepts abordés ne seront pas forcément familiers ; ils peuvent être plus variés et abstraits.</target>
+        <target xml:lang="fr">Ƒôŕ <g id="genid-11" ctype="x-html-strong">Ƒļûéñţ Ŕéàðéŕš</g> ţĥé çôñçéþţš çàñ éẋþàñð ƀéýôñð ŵĥàţ îš ƒàɱîļîàŕ، ƀé ɱôŕé ṽàŕîéð، àñð ƀé àƀšţŕàçţ·</target>
         <note>ID: leveled.reader.topic.choice.fluent.reader</note>
       </trans-unit>
     </body>

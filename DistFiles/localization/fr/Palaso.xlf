@@ -2,816 +2,750 @@
 <xliff xmlns:sil="http://sil.org/software/XLiff" xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
   <file original="Palaso.dll" source-language="en" datatype="plaintext" product-version="3.1.000.0" sil:hard-linebreak-replacement="\n" target-language="fr">
     <body>
-      <trans-unit id="AboutDialog.BuiltOnDate" approved="yes">
+      <trans-unit id="AboutDialog.BuiltOnDate">
         <source xml:lang="en">Built on {0}</source>
+        <target xml:lang="fr">Ɓûîļţ ôñ {0}</target>
         <note>ID: AboutDialog.BuiltOnDate</note>
-        <note>{0} is the date the application was built</note>
-        <target xml:lang="fr" state="final">Construit le {0}</target>
       </trans-unit>
-      <trans-unit id="AboutDialog.NoUpdates" approved="yes">
+      <trans-unit id="AboutDialog.NoUpdates">
         <source xml:lang="en">No Updates</source>
+        <target xml:lang="fr">Ñô Ûþðàţéš</target>
         <note>ID: AboutDialog.NoUpdates</note>
-        <target xml:lang="fr" state="final">Pas de mises à jour</target>
       </trans-unit>
-      <trans-unit id="AboutDialog.WindowTitle" approved="yes">
+      <trans-unit id="AboutDialog.WindowTitle">
         <source xml:lang="en">About {0}</source>
+        <target xml:lang="fr">Àƀôûţ {0}</target>
         <note>ID: AboutDialog.WindowTitle</note>
-        <note>{0} is the application name</note>
-        <target xml:lang="fr" state="final">À propos de {0}</target>
       </trans-unit>
-      <trans-unit id="AboutDialog._checkForUpdates" approved="yes">
+      <trans-unit id="AboutDialog._checkForUpdates">
         <source xml:lang="en">Check For Updates</source>
+        <target xml:lang="fr">Çĥéçķ Ƒôŕ Ûþðàţéš</target>
         <note>ID: AboutDialog._checkForUpdates</note>
-        <target xml:lang="fr" state="final">Rechercher des mises à jour</target>
       </trans-unit>
-      <trans-unit id="AboutDialog._releaseNotesLabel" approved="yes">
+      <trans-unit id="AboutDialog._releaseNotesLabel">
         <source xml:lang="en">Release Notes</source>
+        <target xml:lang="fr">Ŕéļéàšé Ñôţéš</target>
         <note>ID: AboutDialog._releaseNotesLabel</note>
-        <target xml:lang="fr" state="final">Notes de publication</target>
       </trans-unit>
-      <trans-unit id="Application.AlreadyRunning.General" approved="yes">
+      <trans-unit id="Application.AlreadyRunning.General">
         <source xml:lang="en">Another copy of the application is already running. If you cannot find it, restart your computer.</source>
+        <target xml:lang="fr">Àñôţĥéŕ çôþý ôƒ ţĥé àþþļîçàţîôñ îš àļŕéàðý ŕûññîñĝ· Îƒ ýôû çàññôţ ƒîñð îţ، ŕéšţàŕţ ýôûŕ çôɱþûţéŕ·</target>
         <note>ID: Application.AlreadyRunning.General</note>
-        <target xml:lang="fr" state="final">Une autre copie de l'application est déjà en cours d'exécution. Si l'élément cherché est introuvable, redémarrez votre ordinateur.</target>
       </trans-unit>
-      <trans-unit id="Application.AlreadyRunning.Specific" approved="yes">
+      <trans-unit id="Application.AlreadyRunning.Specific">
         <source xml:lang="en">Another copy of {0} is already running. If you cannot find that copy of {0}, restart your computer.</source>
+        <target xml:lang="fr">Àñôţĥéŕ çôþý ôƒ {0} îš àļŕéàðý ŕûññîñĝ· Îƒ ýôû çàññôţ ƒîñð ţĥàţ çôþý ôƒ {0}، ŕéšţàŕţ ýôûŕ çôɱþûţéŕ·</target>
         <note>ID: Application.AlreadyRunning.Specific</note>
-        <note>{0} is the application name</note>
-        <target xml:lang="fr" state="final">Une autre copie de {0} est déjà en cours d'exécution. Si la copie de {0} est introuvable, redémarrez votre ordinateur.</target>
       </trans-unit>
-      <trans-unit id="Application.ProblemStarting.General" approved="yes">
+      <trans-unit id="Application.ProblemStarting.General">
         <source xml:lang="en">There was a problem starting the application which might require that you restart your computer.</source>
+        <target xml:lang="fr">Ţĥéŕé ŵàš à þŕôƀļéɱ šţàŕţîñĝ ţĥé àþþļîçàţîôñ ŵĥîçĥ ɱîĝĥţ ŕéǫûîŕé ţĥàţ ýôû ŕéšţàŕţ ýôûŕ çôɱþûţéŕ·</target>
         <note>ID: Application.ProblemStarting.General</note>
-        <target xml:lang="fr" state="final">Un problème est survenu lors du démarrage de l'application; vous devriez peut-être redémarrer l'ordinateur.</target>
       </trans-unit>
-      <trans-unit id="Application.ProblemStarting.Specific" approved="yes">
+      <trans-unit id="Application.ProblemStarting.Specific">
         <source xml:lang="en">There was a problem starting {0} which might require that you restart your computer.</source>
+        <target xml:lang="fr">Ţĥéŕé ŵàš à þŕôƀļéɱ šţàŕţîñĝ {0} ŵĥîçĥ ɱîĝĥţ ŕéǫûîŕé ţĥàţ ýôû ŕéšţàŕţ ýôûŕ çôɱþûţéŕ·</target>
         <note>ID: Application.ProblemStarting.Specific</note>
-        <note>{0} is the application name</note>
-        <target xml:lang="fr" state="final">Un problème a été rencontré au démarrage de {0} ; il se peut que vous deviez redémarrer l'ordinateur.</target>
       </trans-unit>
-      <trans-unit id="Application.WaitingFinish.General" approved="yes">
+      <trans-unit id="Application.WaitingFinish.General">
         <source xml:lang="en">Waiting for other application to finish...</source>
+        <target xml:lang="fr">Ŵàîţîñĝ ƒôŕ ôţĥéŕ àþþļîçàţîôñ ţô ƒîñîšĥ···</target>
         <note>ID: Application.WaitingFinish.General</note>
-        <target xml:lang="fr" state="final">En attente de la fermeture de l'autre application...</target>
       </trans-unit>
-      <trans-unit id="Application.WaitingFinish.Specific" approved="yes">
+      <trans-unit id="Application.WaitingFinish.Specific">
         <source xml:lang="en">Waiting for other {0} to finish...</source>
+        <target xml:lang="fr">Ŵàîţîñĝ ƒôŕ ôţĥéŕ {0} ţô ƒîñîšĥ···</target>
         <note>ID: Application.WaitingFinish.Specific</note>
-        <note>{0} is the application name</note>
-        <target xml:lang="fr" state="final">En attente de la fermeture de l'autre {0}...</target>
       </trans-unit>
-      <trans-unit id="Common.AbortButton" approved="yes">
+      <trans-unit id="Common.AbortButton">
         <source xml:lang="en">&amp;Abort</source>
+        <target xml:lang="fr">&amp;Àƀôŕţ</target>
         <note>ID: Common.AbortButton</note>
-        <target xml:lang="fr" state="final">&amp;Abandonner</target>
       </trans-unit>
-      <trans-unit id="Common.CancelButton" approved="yes">
+      <trans-unit id="Common.CancelButton">
         <source xml:lang="en">&amp;Cancel</source>
+        <target xml:lang="fr">&amp;Çàñçéļ</target>
         <note>ID: Common.CancelButton</note>
-        <target xml:lang="fr" state="final">&amp;Annuler</target>
       </trans-unit>
-      <trans-unit id="Common.IgnoreButton" approved="yes">
+      <trans-unit id="Common.IgnoreButton">
         <source xml:lang="en">&amp;Ignore</source>
+        <target xml:lang="fr">&amp;Îĝñôŕé</target>
         <note>ID: Common.IgnoreButton</note>
-        <target xml:lang="fr" state="final">&amp;Ignorer</target>
       </trans-unit>
-      <trans-unit id="Common.No" approved="yes">
+      <trans-unit id="Common.No">
         <source xml:lang="en">No</source>
+        <target xml:lang="fr">Ñô</target>
         <note>ID: Common.No</note>
-        <target xml:lang="fr" state="final">Non</target>
       </trans-unit>
-      <trans-unit id="Common.NoButton" approved="yes">
+      <trans-unit id="Common.NoButton">
         <source xml:lang="en">&amp;No</source>
+        <target xml:lang="fr">&amp;Ñô</target>
         <note>ID: Common.NoButton</note>
-        <target xml:lang="fr" state="final">&amp;Non</target>
       </trans-unit>
-      <trans-unit id="Common.OKButton" approved="yes">
+      <trans-unit id="Common.OKButton">
         <source xml:lang="en">&amp;OK</source>
+        <target xml:lang="fr">&amp;ÔĶ</target>
         <note>ID: Common.OKButton</note>
-        <target xml:lang="fr" state="final">&amp;OK</target>
       </trans-unit>
-      <trans-unit id="Common.RetryButton" approved="yes">
+      <trans-unit id="Common.RetryButton">
         <source xml:lang="en">&amp;Retry</source>
+        <target xml:lang="fr">&amp;Ŕéţŕý</target>
         <note>ID: Common.RetryButton</note>
-        <target xml:lang="fr" state="final">&amp;Réessayer</target>
       </trans-unit>
-      <trans-unit id="Common.Yes" approved="yes">
+      <trans-unit id="Common.Yes">
         <source xml:lang="en">Yes</source>
+        <target xml:lang="fr">Ýéš</target>
         <note>ID: Common.Yes</note>
-        <target xml:lang="fr" state="final">Oui</target>
       </trans-unit>
-      <trans-unit id="Common.YesButton" approved="yes">
+      <trans-unit id="Common.YesButton">
         <source xml:lang="en">&amp;Yes</source>
+        <target xml:lang="fr">&amp;Ýéš</target>
         <note>ID: Common.YesButton</note>
-        <target xml:lang="fr" state="final">&amp;Oui</target>
       </trans-unit>
-      <trans-unit id="CustomIdentifierView.betterLabel1" approved="yes">
+      <trans-unit id="CustomIdentifierView.betterLabel1">
         <source xml:lang="en">RFC5646 code:</source>
+        <target xml:lang="fr">ŔƑÇ⑤⑥④⑥ çôðé∶</target>
         <note>ID: CustomIdentifierView.betterLabel1</note>
-        <note>label describes the code for a custom identifier. Translate only 'code'</note>
-        <target xml:lang="fr" state="final">Code RFC5646:</target>
       </trans-unit>
-      <trans-unit id="CustomIdentifierView.linkLabel1" approved="yes">
+      <trans-unit id="CustomIdentifierView.linkLabel1">
         <source xml:lang="en">Read about language identifiers on the web</source>
+        <target xml:lang="fr">Ŕéàð àƀôûţ ļàñĝûàĝé îðéñţîƒîéŕš ôñ ţĥé ŵéƀ</target>
         <note>ID: CustomIdentifierView.linkLabel1</note>
-        <note>text used in the link to a webpage that describes the language identifiers</note>
-        <target xml:lang="fr" state="final">Lire sur le Web concernant les identificateurs de langue</target>
       </trans-unit>
-      <trans-unit id="DialogBoxes.ConfirmRecycleDialog.MessageForMultipleItems" approved="yes">
+      <trans-unit id="DialogBoxes.ConfirmRecycleDialog.MessageForMultipleItems">
         <source xml:lang="en">{0} will be moved to the Recycle Bin.</source>
+        <target xml:lang="fr">{0} ŵîļļ ƀé ɱôṽéð ţô ţĥé Ŕéçýçļé Ɓîñ·</target>
         <note>ID: DialogBoxes.ConfirmRecycleDialog.MessageForMultipleItems</note>
-        <note>Param {0} is a description of the things being deleted (e.g., "The selected files")</note>
-        <target xml:lang="fr" state="final">{0} va être déplacé dans la corbeille.</target>
       </trans-unit>
-      <trans-unit id="DialogBoxes.ConfirmRecycleDialog.MessageForSingleItem" approved="yes">
+      <trans-unit id="DialogBoxes.ConfirmRecycleDialog.MessageForSingleItem">
         <source xml:lang="en">{0} will be moved to the Recycle Bin.</source>
+        <target xml:lang="fr">{0} ŵîļļ ƀé ɱôṽéð ţô ţĥé Ŕéçýçļé Ɓîñ·</target>
         <note>ID: DialogBoxes.ConfirmRecycleDialog.MessageForSingleItem</note>
-        <note>Param {0} is a file name</note>
-        <target xml:lang="fr" state="final">{0} va être déplacé dans la corbeille.</target>
       </trans-unit>
-      <trans-unit id="DialogBoxes.ConfirmRecycleDialog.WindowTitle" approved="yes">
+      <trans-unit id="DialogBoxes.ConfirmRecycleDialog.WindowTitle">
         <source xml:lang="en">Confirm Delete</source>
+        <target xml:lang="fr">Çôñƒîŕɱ Ðéļéţé</target>
         <note>ID: DialogBoxes.ConfirmRecycleDialog.WindowTitle</note>
-        <target xml:lang="fr" state="final">Confirmer la suppression</target>
       </trans-unit>
-      <trans-unit id="DialogBoxes.ConfirmRecycleDialog.cancelBtn" approved="yes">
+      <trans-unit id="DialogBoxes.ConfirmRecycleDialog.cancelBtn">
         <source xml:lang="en">&amp;Cancel</source>
+        <target xml:lang="fr">&amp;Çàñçéļ</target>
         <note>ID: DialogBoxes.ConfirmRecycleDialog.cancelBtn</note>
-        <target xml:lang="fr" state="final">&amp;Annuler</target>
       </trans-unit>
-      <trans-unit id="DialogBoxes.ConfirmRecycleDialog.deleteBtn" approved="yes">
+      <trans-unit id="DialogBoxes.ConfirmRecycleDialog.deleteBtn">
         <source xml:lang="en">&amp;Delete</source>
+        <target xml:lang="fr">&amp;Ðéļéţé</target>
         <note>ID: DialogBoxes.ConfirmRecycleDialog.deleteBtn</note>
-        <target xml:lang="fr" state="final">&amp;Supprimer</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.AlmostMatchingImages" approved="yes">
+      <trans-unit id="ImageToolbox.AlmostMatchingImages">
         <source xml:lang="en">Found {0} images with names close to “{1}”</source>
+        <target xml:lang="fr">Ƒôûñð {0} îɱàĝéš ŵîţĥ ñàɱéš çļôšé ţô “{1}”</target>
         <note>ID: ImageToolbox.AlmostMatchingImages</note>
-        <note>The {0} will be replaced by the number of images found.  The {1} will be replaced with the search string.</note>
-        <target xml:lang="fr" state="final">{0} image(s) trouvée(s) dont le nom ressemble à {1}</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.ArtOfReading" approved="yes">
+      <trans-unit id="ImageToolbox.ArtOfReading">
         <source xml:lang="en">Art Of Reading</source>
+        <target xml:lang="fr">Àŕţ Ôƒ Ŕéàðîñĝ</target>
         <note>ID: ImageToolbox.ArtOfReading</note>
-        <target xml:lang="fr" state="final">L'art de la lecture</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.Camera" approved="yes">
+      <trans-unit id="ImageToolbox.Camera">
         <source xml:lang="en">Camera</source>
+        <target xml:lang="fr">Çàɱéŕà</target>
         <note>ID: ImageToolbox.Camera</note>
-        <target xml:lang="fr" state="final">Appareil photo</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.CopyExemplarMetadata" approved="yes">
+      <trans-unit id="ImageToolbox.CopyExemplarMetadata">
         <source xml:lang="en">Use {0}</source>
+        <target xml:lang="fr">Ûšé {0}</target>
         <note>ID: ImageToolbox.CopyExemplarMetadata</note>
-        <note>Used to copy a previous metadata set to the current image. The  {0} will be replaced with the name of the exemplar image.</note>
-        <target xml:lang="fr" state="final">Utiliser {0}</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.Crop" approved="yes">
+      <trans-unit id="ImageToolbox.Crop">
         <source xml:lang="en">Crop</source>
+        <target xml:lang="fr">Çŕôþ</target>
         <note>ID: ImageToolbox.Crop</note>
-        <target xml:lang="fr" state="final">Rogner</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.DownloadArtOfReading" approved="yes">
+      <trans-unit id="ImageToolbox.DownloadArtOfReading">
         <source xml:lang="en">Download Art Of Reading Installer</source>
+        <target xml:lang="fr">Ðôŵñļôàð Àŕţ Ôƒ Ŕéàðîñĝ Îñšţàļļéŕ</target>
         <note>ID: ImageToolbox.DownloadArtOfReading</note>
-        <target xml:lang="fr" state="final">Télécharger l'installateur d'Art of Reading</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.EditMetadataLink" approved="yes">
+      <trans-unit id="ImageToolbox.EditMetadataLink">
         <source xml:lang="en">Edit...</source>
+        <target xml:lang="fr">Éðîţ···</target>
         <note>ID: ImageToolbox.EditMetadataLink</note>
-        <target xml:lang="fr" state="final">Éditer...</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.EnterSearchTerms" approved="yes">
+      <trans-unit id="ImageToolbox.EnterSearchTerms">
         <source xml:lang="en">In the box above, type what you are searching for, then press ENTER.</source>
+        <target xml:lang="fr">Îñ ţĥé ƀôẋ àƀôṽé، ţýþé ŵĥàţ ýôû àŕé šéàŕçĥîñĝ ƒôŕ، ţĥéñ þŕéšš ÉÑŢÉŔ·</target>
         <note>ID: ImageToolbox.EnterSearchTerms</note>
-        <note xml:lang="en">OLD TEXT (before 4.1.000.0): This is the 'Art Of Reading' gallery. In the box above, type what you are searching for, then press ENTER. You can type words in English and Indonesian.</note>
-        <target xml:lang="fr" state="final">Dans le champ ci-dessus, écrivez ce que vous recherchez, puis appuyez sur la touche Entrée.</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.FileButton" approved="yes">
+      <trans-unit id="ImageToolbox.FileButton">
         <source xml:lang="en">File</source>
+        <target xml:lang="fr">Ƒîļé</target>
         <note>ID: ImageToolbox.FileButton</note>
-        <target xml:lang="fr" state="final">Fichier</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.FileChooserTitle" approved="yes">
+      <trans-unit id="ImageToolbox.FileChooserTitle">
         <source xml:lang="en">Choose Picture File</source>
+        <target xml:lang="fr">Çĥôôšé Þîçţûŕé Ƒîļé</target>
         <note>ID: ImageToolbox.FileChooserTitle</note>
-        <note>Title shown for a file chooser dialog brought up by the ImageToolbox</note>
-        <target xml:lang="fr" state="final">Choisir fichier Image</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.Galleries" approved="yes">
+      <trans-unit id="ImageToolbox.Galleries">
         <source xml:lang="en">Galleries</source>
+        <target xml:lang="fr">Ĝàļļéŕîéš</target>
         <note>ID: ImageToolbox.Galleries</note>
-        <target xml:lang="fr" state="final">Galeries</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.GenericGettingImageProblem" approved="yes">
+      <trans-unit id="ImageToolbox.GenericGettingImageProblem">
         <source xml:lang="en">Sorry, something went wrong while getting the image.</source>
+        <target xml:lang="fr">Šôŕŕý، šôɱéţĥîñĝ ŵéñţ ŵŕôñĝ ŵĥîļé ĝéţţîñĝ ţĥé îɱàĝé·</target>
         <note>ID: ImageToolbox.GenericGettingImageProblem</note>
-        <target xml:lang="fr" state="final">Désolé, un problème est survenu durant la recherche de l'image.</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.GenericProblem" approved="yes">
+      <trans-unit id="ImageToolbox.GenericProblem">
         <source xml:lang="en">Sorry, something went wrong with the ImageToolbox</source>
+        <target xml:lang="fr">Šôŕŕý، šôɱéţĥîñĝ ŵéñţ ŵŕôñĝ ŵîţĥ ţĥé ÎɱàĝéŢôôļƀôẋ</target>
         <note>ID: ImageToolbox.GenericProblem</note>
-        <target xml:lang="fr" state="final">Désolé, la boîte à outils image a rencontré un problème</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.GetPicture" approved="yes">
+      <trans-unit id="ImageToolbox.GetPicture">
         <source xml:lang="en">Get Picture</source>
+        <target xml:lang="fr">Ĝéţ Þîçţûŕé</target>
         <note>ID: ImageToolbox.GetPicture</note>
-        <target xml:lang="fr" state="final">Sélectionner une image</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.ImageGalleries" approved="yes">
+      <trans-unit id="ImageToolbox.ImageGalleries">
         <source xml:lang="en">Image Galleries</source>
+        <target xml:lang="fr">Îɱàĝé Ĝàļļéŕîéš</target>
         <note>ID: ImageToolbox.ImageGalleries</note>
-        <target xml:lang="fr" state="final">Galeries d'images</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.ImageToolboxWindowTitle" approved="yes">
+      <trans-unit id="ImageToolbox.ImageToolboxWindowTitle">
         <source xml:lang="en">Image Toolbox</source>
+        <target xml:lang="fr">Îɱàĝé Ţôôļƀôẋ</target>
         <note>ID: ImageToolbox.ImageToolboxWindowTitle</note>
-        <target xml:lang="fr" state="final">Boîte à outils image</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.InstallArtOfReading" approved="yes">
+      <trans-unit id="ImageToolbox.InstallArtOfReading">
         <source xml:lang="en">Install the Art Of Reading package (this may be very slow)</source>
+        <target xml:lang="fr">Îñšţàļļ ţĥé Àŕţ Ôƒ Ŕéàðîñĝ þàçķàĝé (ţĥîš ɱàý ƀé ṽéŕý šļôŵ)</target>
         <note>ID: ImageToolbox.InstallArtOfReading</note>
-        <target xml:lang="fr" state="final">Installer le pack Art de la lecture (l'installation peut prendre longtemps)</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.MatchingImages" approved="yes">
+      <trans-unit id="ImageToolbox.MatchingImages">
         <source xml:lang="en">Found {0} images</source>
+        <target xml:lang="fr">Ƒôûñð {0} îɱàĝéš</target>
         <note>ID: ImageToolbox.MatchingImages</note>
-        <note>The {0} will be replaced by the number of matching images</note>
-        <target xml:lang="fr" state="final">{0} image(s) trouvée(s)</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.NewMultilingual" approved="yes">
+      <trans-unit id="ImageToolbox.NewMultilingual">
         <source xml:lang="en">Did you know that there is a new version of this collection which lets you search in Arabic, Bengali, Chinese, English, French, Indonesian, Hindi, Portuguese, Spanish, Thai, or Swahili?  It is free and available for downloading.</source>
+        <target xml:lang="fr">Ðîð ýôû ķñôŵ ţĥàţ ţĥéŕé îš à ñéŵ ṽéŕšîôñ ôƒ ţĥîš çôļļéçţîôñ ŵĥîçĥ ļéţš ýôû šéàŕçĥ îñ Àŕàƀîç، Ɓéñĝàļî، Çĥîñéšé، Éñĝļîšĥ، Ƒŕéñçĥ، Îñðôñéšîàñ، Ĥîñðî، Þôŕţûĝûéšé، Šþàñîšĥ، Ţĥàî، ôŕ Šŵàĥîļî¿  Îţ îš ƒŕéé àñð àṽàîļàƀļé ƒôŕ ðôŵñļôàðîñĝ·</target>
         <note>ID: ImageToolbox.NewMultilingual</note>
-        <note xml:lang="en">OLD TEXT (before 4.0, added space): Did you know that there is a new version of this collection which lets you search in Arabic, Bengali, Chinese, English, French, Indonesian, Hindi, Portuguese, Spanish, Thai, or Swahili? It is free and available for downloading.</note>
-        <target xml:lang="fr" state="final">Saviez-vous qu'il existe une nouvelle version de cette collection permettant de rechercher en anglais, en arabe, en bengali, en chinois, en espagnol, en français, en hindi, en indonésien, en portugais, en swahili ou en thaï ? Cette version peut être téléchargée gratuitement.</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.NoArtOfReading" approved="yes">
+      <trans-unit id="ImageToolbox.NoArtOfReading">
         <source xml:lang="en">This computer doesn't appear to have the 'Art Of Reading' gallery installed yet.</source>
+        <target xml:lang="fr">Ţĥîš çôɱþûţéŕ ðôéšñ'ţ àþþéàŕ ţô ĥàṽé ţĥé 'Àŕţ Ôƒ Ŕéàðîñĝ' ĝàļļéŕý îñšţàļļéð ýéţ·</target>
         <note>ID: ImageToolbox.NoArtOfReading</note>
-        <target xml:lang="fr" state="final">Aucune galerie "Art de la lecture" ne semble être installée sur cet ordinateur.</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.NoGalleries" approved="yes">
+      <trans-unit id="ImageToolbox.NoGalleries">
         <source xml:lang="en">This computer doesn't appear to have any galleries installed yet.</source>
+        <target xml:lang="fr">Ţĥîš çôɱþûţéŕ ðôéšñ'ţ àþþéàŕ ţô ĥàṽé àñý ĝàļļéŕîéš îñšţàļļéð ýéţ·</target>
         <note>ID: ImageToolbox.NoGalleries</note>
-        <target xml:lang="fr" state="final">Cet ordinateur ne semble toujours pas avoir de galeries installées.</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.NoMatchingImages" approved="yes">
+      <trans-unit id="ImageToolbox.NoMatchingImages">
         <source xml:lang="en">Found no matching images</source>
+        <target xml:lang="fr">Ƒôûñð ñô ɱàţçĥîñĝ îɱàĝéš</target>
         <note>ID: ImageToolbox.NoMatchingImages</note>
-        <target xml:lang="fr" state="final">Aucune image correspondante trouvée</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.PictureFiles" approved="yes">
+      <trans-unit id="ImageToolbox.PictureFiles">
         <source xml:lang="en">picture files</source>
+        <target xml:lang="fr">þîçţûŕé ƒîļéš</target>
         <note>ID: ImageToolbox.PictureFiles</note>
-        <note>Shown in the file-picking dialog to describe what kind of files the dialog is filtering for</note>
-        <target xml:lang="fr" state="final">fichiers image</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.ProblemGettingImageFromDevice" approved="yes">
+      <trans-unit id="ImageToolbox.ProblemGettingImageFromDevice">
         <source xml:lang="en">Problem Getting Image</source>
+        <target xml:lang="fr">Þŕôƀļéɱ Ĝéţţîñĝ Îɱàĝé</target>
         <note>ID: ImageToolbox.ProblemGettingImageFromDevice</note>
-        <target xml:lang="fr" state="final">Un problème est survenu en chargeant l'image</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.ProblemLoadingImage" approved="yes">
+      <trans-unit id="ImageToolbox.ProblemLoadingImage">
         <source xml:lang="en">Sorry, there was a problem loading that image.</source>
+        <target xml:lang="fr">Šôŕŕý، ţĥéŕé ŵàš à þŕôƀļéɱ ļôàðîñĝ ţĥàţ îɱàĝé·</target>
         <note>ID: ImageToolbox.ProblemLoadingImage</note>
-        <target xml:lang="fr" state="final">Désolé, un problème est survenu durant le chargement de cette image.</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.PromptForMissingMetadata" approved="yes">
+      <trans-unit id="ImageToolbox.PromptForMissingMetadata">
         <source xml:lang="en">This image does not know:\n\nWho created it?\nWho can use it?</source>
+        <target xml:lang="fr">Ţĥîš îɱàĝé ðôéš ñôţ ķñôŵ∶\n\nŴĥô çŕéàţéð îţ¿\nŴĥô çàñ ûšé îţ¿</target>
         <note>ID: ImageToolbox.PromptForMissingMetadata</note>
-        <target xml:lang="fr" state="final">Cette image ignore :\n\nQui en est le créateur ?\nQui peut l'utiliser ?</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.Scanner" approved="yes">
+      <trans-unit id="ImageToolbox.Scanner">
         <source xml:lang="en">Scanner</source>
+        <target xml:lang="fr">Šçàññéŕ</target>
         <note>ID: ImageToolbox.Scanner</note>
-        <target xml:lang="fr" state="final">Scanner</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.SearchArtOfReading" approved="yes">
+      <trans-unit id="ImageToolbox.SearchArtOfReading">
         <source xml:lang="en">Search the Art of Reading Gallery</source>
+        <target xml:lang="fr">Šéàŕçĥ ţĥé Àŕţ ôƒ Ŕéàðîñĝ Ĝàļļéŕý</target>
         <note>ID: ImageToolbox.SearchArtOfReading</note>
-        <target xml:lang="fr" state="final">Chercher dans la galerie Art de la lecture</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.SearchLanguage" approved="yes">
+      <trans-unit id="ImageToolbox.SearchLanguage">
         <source xml:lang="en">The search box is currently set to {0}</source>
+        <target xml:lang="fr">Ţĥé šéàŕçĥ ƀôẋ îš çûŕŕéñţļý šéţ ţô {0}</target>
         <note>ID: ImageToolbox.SearchLanguage</note>
-        <note>The {0} will be replaced by the name of the language used in the searches.</note>
-        <target xml:lang="fr" state="final">Le champ de recherche est actuellement réglé sur {0}</target>
       </trans-unit>
-      <trans-unit id="ImageToolbox.SetUpMetadataLink" approved="yes">
+      <trans-unit id="ImageToolbox.SetUpMetadataLink">
         <source xml:lang="en">Set up metadata...</source>
+        <target xml:lang="fr">Šéţ ûþ ɱéţàðàţà···</target>
         <note>ID: ImageToolbox.SetUpMetadataLink</note>
-        <target xml:lang="fr" state="final">Configurer les métadonnées...</target>
       </trans-unit>
-      <trans-unit id="IpaIdentifierView.betterLabel1" approved="yes">
+      <trans-unit id="IpaIdentifierView.betterLabel1">
         <source xml:lang="en">Purpose:</source>
+        <target xml:lang="fr">Þûŕþôšé∶</target>
         <note>ID: IpaIdentifierView.betterLabel1</note>
-        <note>In writing system setup when IPA special option is selected: Label for the purpose combo box</note>
-        <target xml:lang="fr" state="final">But:</target>
       </trans-unit>
-      <trans-unit id="IpaIdentifierView.linkLabel1" approved="yes">
+      <trans-unit id="IpaIdentifierView.linkLabel1">
         <source xml:lang="en">Read about IPA transcription on the web</source>
+        <target xml:lang="fr">Ŕéàð àƀôûţ ÎÞÀ ţŕàñšçŕîþţîôñ ôñ ţĥé ŵéƀ</target>
         <note>ID: IpaIdentifierView.linkLabel1</note>
-        <note>In writing system setup when IPA special option is selected: text used in link to a webpage describing IPA transcription</note>
-        <target xml:lang="fr" state="final">Lire sur le Web concernant la transcription IPA</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup.AlternateNamesHeader" approved="yes">
+      <trans-unit id="LanguageLookup.AlternateNamesHeader">
         <source xml:lang="en">Other Names</source>
+        <target xml:lang="fr">Ôţĥéŕ Ñàɱéš</target>
         <note>ID: LanguageLookup.AlternateNamesHeader</note>
-        <target xml:lang="fr" state="final">Autres noms</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup.CannotFindMyLanguage.LanguageLookup.CannotFindMyLanguageExplanation2" approved="yes">
+      <trans-unit id="LanguageLookup.CannotFindMyLanguage.LanguageLookup.CannotFindMyLanguageExplanation2">
         <source xml:lang="en">This list should include all the ISO-639 languages, including all the alternative names known to ethnologue.com.\n\nIf necessary, use the "Unlisted Language" option, which will be selected for you now.</source>
+        <target xml:lang="fr">Ţĥîš ļîšţ šĥôûļð îñçļûðé àļļ ţĥé ÎŠÔ‐⑥③⑨ ļàñĝûàĝéš، îñçļûðîñĝ àļļ ţĥé àļţéŕñàţîṽé ñàɱéš ķñôŵñ ţô éţĥñôļôĝûé·çôɱ·\n\nÎƒ ñéçéššàŕý، ûšé ţĥé "Ûñļîšţéð Ļàñĝûàĝé" ôþţîôñ، ŵĥîçĥ ŵîļļ ƀé šéļéçţéð ƒôŕ ýôû ñôŵ·</target>
         <note>ID: LanguageLookup.CannotFindMyLanguage.LanguageLookup.CannotFindMyLanguageExplanation2</note>
-        <target xml:lang="fr" state="final">Cette liste doit inclure toutes les langues ISO-639, y compris les noms alternatifs figurant sur ethnologue.com.\n\nSi nécessaire utilisez l'option "langue non inscrite", qui sera sélectionnée par défaut.</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup.CannotFindMyLanguage.LinkToEthnologue" approved="yes">
+      <trans-unit id="LanguageLookup.CannotFindMyLanguage.LinkToEthnologue">
         <source xml:lang="en">Ethnologue.com</source>
+        <target xml:lang="fr">Éţĥñôļôĝûé·çôɱ</target>
         <note>ID: LanguageLookup.CannotFindMyLanguage.LinkToEthnologue</note>
-        <note>It's ok to change what this shows; the underlying destination will remain ethnologue.com</note>
-        <target xml:lang="fr" state="final">Ethnologue.com</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup.CannotFindMyLanguage.LinkToSILInformationAboutLanguageCodes" approved="yes">
+      <trans-unit id="LanguageLookup.CannotFindMyLanguage.LinkToSILInformationAboutLanguageCodes">
         <source xml:lang="en">About Language 639-3 Codes &amp; How To Apply For New Ones</source>
+        <target xml:lang="fr">Àƀôûţ Ļàñĝûàĝé ⑥③⑨‐③ Çôðéš &amp; Ĥôŵ Ţô Àþþļý Ƒôŕ Ñéŵ Ôñéš</target>
         <note>ID: LanguageLookup.CannotFindMyLanguage.LinkToSILInformationAboutLanguageCodes</note>
-        <target xml:lang="fr" state="final">Au sujet des codes ISO 639-3 pour la représentation des noms de langues &amp; Comment soumettre de nouveaux noms de langues</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup.CannotFindMyLanguageWindowTitle" approved="yes">
+      <trans-unit id="LanguageLookup.CannotFindMyLanguageWindowTitle">
         <source xml:lang="en">About The ISO Language Registry</source>
+        <target xml:lang="fr">Àƀôûţ Ţĥé ÎŠÔ Ļàñĝûàĝé Ŕéĝîšţŕý</target>
         <note>ID: LanguageLookup.CannotFindMyLanguageWindowTitle</note>
-        <target xml:lang="fr" state="final">Au sujet du registre de langues ISO</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup.CodeHeader" approved="yes">
+      <trans-unit id="LanguageLookup.CodeHeader">
         <source xml:lang="en">Code</source>
+        <target xml:lang="fr">Çôðé</target>
         <note>ID: LanguageLookup.CodeHeader</note>
-        <target xml:lang="fr" state="final">Code</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup.CountryCount" approved="yes">
+      <trans-unit id="LanguageLookup.CountryCount">
         <source xml:lang="en">{0} Countries</source>
+        <target xml:lang="fr">{0} Çôûñţŕîéš</target>
         <note>ID: LanguageLookup.CountryCount</note>
-        <note>Shown when there are multiple countries and it is just confusing to list them all. {0} is a count of countries.</note>
-        <target xml:lang="fr" state="final">{0} pays</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup.CountryHeader" approved="yes">
+      <trans-unit id="LanguageLookup.CountryHeader">
         <source xml:lang="en">Country</source>
+        <target xml:lang="fr">Çôûñţŕý</target>
         <note>ID: LanguageLookup.CountryHeader</note>
-        <target xml:lang="fr" state="final">Pays</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup.DesiredLanguageDisplayNameLabel" approved="yes">
+      <trans-unit id="LanguageLookup.DesiredLanguageDisplayNameLabel">
         <source xml:lang="en">You can change how the language name will be displayed here:</source>
+        <target xml:lang="fr">Ýôû çàñ çĥàñĝé ĥôŵ ţĥé ļàñĝûàĝé ñàɱé ŵîļļ ƀé ðîšþļàýéð ĥéŕé∶</target>
         <note>ID: LanguageLookup.DesiredLanguageDisplayNameLabel</note>
-        <target xml:lang="fr" state="final">Vous pouvez modifier l'affichage du nom de la langue ici :</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup.LanguageLookupDialogWindowTitle" approved="yes">
+      <trans-unit id="LanguageLookup.LanguageLookupDialogWindowTitle">
         <source xml:lang="en">Lookup Language Code...</source>
+        <target xml:lang="fr">Ļôôķûþ Ļàñĝûàĝé Çôðé···</target>
         <note>ID: LanguageLookup.LanguageLookupDialogWindowTitle</note>
-        <target xml:lang="fr" state="final">Consultation du Code des langues...</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup.PrimaryNameHeader" approved="yes">
+      <trans-unit id="LanguageLookup.PrimaryNameHeader">
         <source xml:lang="en">Name</source>
+        <target xml:lang="fr">Ñàɱé</target>
         <note>ID: LanguageLookup.PrimaryNameHeader</note>
-        <target xml:lang="fr" state="final">Nom</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup.ShowRegionalDialectsLabel" approved="yes">
+      <trans-unit id="LanguageLookup.ShowRegionalDialectsLabel">
         <source xml:lang="en">Show regional dialects</source>
+        <target xml:lang="fr">Šĥôŵ ŕéĝîôñàļ ðîàļéçţš</target>
         <note>ID: LanguageLookup.ShowRegionalDialectsLabel</note>
-        <target xml:lang="fr" state="final">Montrer les dialectes régionaux</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup.UnlistedLanguage" approved="yes">
+      <trans-unit id="LanguageLookup.UnlistedLanguage">
         <source xml:lang="en">Unlisted Language</source>
+        <target xml:lang="fr">Ûñļîšţéð Ļàñĝûàĝé</target>
         <note>ID: LanguageLookup.UnlistedLanguage</note>
-        <target xml:lang="fr" state="final">Langue non inscrite sur la liste</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup._cannotFindLanguageLink" approved="yes">
+      <trans-unit id="LanguageLookup._cannotFindLanguageLink">
         <source xml:lang="en">Can't find your language?</source>
+        <target xml:lang="fr">Çàñ'ţ ƒîñð ýôûŕ ļàñĝûàĝé¿</target>
         <note>ID: LanguageLookup._cannotFindLanguageLink</note>
-        <target xml:lang="fr" state="final">Vous ne trouvez pas votre langue ?</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup._scriptsAndVariantsLabel" approved="yes">
+      <trans-unit id="LanguageLookup._scriptsAndVariantsLabel">
         <source xml:lang="en">my script variant label</source>
+        <target xml:lang="fr">ɱý šçŕîþţ ṽàŕîàñţ ļàƀéļ</target>
         <note>ID: LanguageLookup._scriptsAndVariantsLabel</note>
-        <target xml:lang="fr" state="final">étiquette pour ma variante de la forme écrite</target>
       </trans-unit>
-      <trans-unit id="LanguageLookup._scriptsAndVariantsLink" approved="yes">
+      <trans-unit id="LanguageLookup._scriptsAndVariantsLink">
         <source xml:lang="en">Script and Variant</source>
+        <target xml:lang="fr">Šçŕîþţ àñð Ṽàŕîàñţ</target>
         <note>ID: LanguageLookup._scriptsAndVariantsLink</note>
-        <target xml:lang="fr" state="final">Écriture et variante</target>
       </trans-unit>
-      <trans-unit id="MemoryWarning" approved="yes">
+      <trans-unit id="MemoryWarning">
         <source xml:lang="en">Unfortunately, {0} is starting to get short of memory, and may soon slow down or experience other problems. We recommend that you quit and restart it when convenient.</source>
+        <target xml:lang="fr">Ûñƒôŕţûñàţéļý، {0} îš šţàŕţîñĝ ţô ĝéţ šĥôŕţ ôƒ ɱéɱôŕý، àñð ɱàý šôôñ šļôŵ ðôŵñ ôŕ éẋþéŕîéñçé ôţĥéŕ þŕôƀļéɱš· Ŵé ŕéçôɱɱéñð ţĥàţ ýôû ǫûîţ àñð ŕéšţàŕţ îţ ŵĥéñ çôñṽéñîéñţ·</target>
         <note>ID: MemoryWarning</note>
-        <target xml:lang="fr" state="final">Malheureusement, {0} commence à manquer de mémoire, et risque de ralentir prochainement ou de rencontrer d'autres problèmes. Nous vous recommandons de quitter et de redémarrer, le moment venu.</target>
       </trans-unit>
-      <trans-unit id="MetadataDisplay.Creator" approved="yes">
+      <trans-unit id="MetadataDisplay.Creator">
         <source xml:lang="en">Creator: {0}</source>
+        <target xml:lang="fr">Çŕéàţôŕ∶ {0}</target>
         <note>ID: MetadataDisplay.Creator</note>
-        <target xml:lang="fr" state="final">Créateur : {0}</target>
       </trans-unit>
-      <trans-unit id="MetadataDisplay.CreatorLabel" approved="yes">
+      <trans-unit id="MetadataDisplay.CreatorLabel">
         <source xml:lang="en">Creator</source>
+        <target xml:lang="fr">Çŕéàţôŕ</target>
         <note>ID: MetadataDisplay.CreatorLabel</note>
-        <target xml:lang="fr" state="final">Créateur</target>
       </trans-unit>
-      <trans-unit id="MetadataDisplay.LicenseInfo" approved="yes">
+      <trans-unit id="MetadataDisplay.LicenseInfo">
         <source xml:lang="en">License Info</source>
+        <target xml:lang="fr">Ļîçéñšé Îñƒô</target>
         <note>ID: MetadataDisplay.LicenseInfo</note>
-        <target xml:lang="fr" state="final">Informations sur la Licence</target>
       </trans-unit>
-      <trans-unit id="MetadataDisplay.Licenses.CreativeCommons.AttributionRequired" sil:dynamic="true" approved="yes">
+      <trans-unit id="MetadataDisplay.Licenses.CreativeCommons.AttributionRequired" sil:dynamic="true">
         <source xml:lang="en">You must keep the copyright and credits for authors, illustrators, etc.</source>
+        <target xml:lang="fr">Ýôû ɱûšţ ķééþ ţĥé çôþýŕîĝĥţ àñð çŕéðîţš ƒôŕ àûţĥôŕš، îļļûšţŕàţôŕš، éţç·</target>
         <note>ID: MetadataDisplay.Licenses.CreativeCommons.AttributionRequired</note>
-        <note>See http://creativecommons.org/ to find out how this is normally translated in your language. What we're aiming for here is an easy to understand summary.</note>
-        <target xml:lang="fr" state="final">Les mentions relatives aux droits d'auteur, d'illustrateur, etc. doivent être conservées.</target>
       </trans-unit>
-      <trans-unit id="MetadataDisplay.Licenses.CreativeCommons.CommercialUseAllowed" sil:dynamic="true" approved="yes">
+      <trans-unit id="MetadataDisplay.Licenses.CreativeCommons.CommercialUseAllowed" sil:dynamic="true">
         <source xml:lang="en">You are free to make commercial use of this work.</source>
+        <target xml:lang="fr">Ýôû àŕé ƒŕéé ţô ɱàķé çôɱɱéŕçîàļ ûšé ôƒ ţĥîš ŵôŕķ·</target>
         <note>ID: MetadataDisplay.Licenses.CreativeCommons.CommercialUseAllowed</note>
-        <note>See http://creativecommons.org/ to find out how this is normally translated in your language. What we're aiming for here is an easy to understand summary.</note>
-        <target xml:lang="fr" state="final">Cette création peut être utilisée à des fins commerciales.</target>
       </trans-unit>
-      <trans-unit id="MetadataDisplay.Licenses.CreativeCommons.Derivatives" sil:dynamic="true" approved="yes">
+      <trans-unit id="MetadataDisplay.Licenses.CreativeCommons.Derivatives" sil:dynamic="true">
         <source xml:lang="en">You may adapt and add to this work.</source>
+        <target xml:lang="fr">Ýôû ɱàý àðàþţ àñð àðð ţô ţĥîš ŵôŕķ·</target>
         <note>ID: MetadataDisplay.Licenses.CreativeCommons.Derivatives</note>
-        <note>See http://creativecommons.org/ to find out how this is normally translated in your language. What we're aiming for here is an easy to understand summary.</note>
-        <target xml:lang="fr" state="final">Cette création peut être adaptée ou complétée.</target>
       </trans-unit>
-      <trans-unit id="MetadataDisplay.Licenses.CreativeCommons.DerivativesWithShareAndShareAlike" sil:dynamic="true" approved="yes">
+      <trans-unit id="MetadataDisplay.Licenses.CreativeCommons.DerivativesWithShareAndShareAlike" sil:dynamic="true">
         <source xml:lang="en">You may adapt and add to this work, but you may distribute the resulting work only under the same or similar license to this one.</source>
+        <target xml:lang="fr">Ýôû ɱàý àðàþţ àñð àðð ţô ţĥîš ŵôŕķ، ƀûţ ýôû ɱàý ðîšţŕîƀûţé ţĥé ŕéšûļţîñĝ ŵôŕķ ôñļý ûñðéŕ ţĥé šàɱé ôŕ šîɱîļàŕ ļîçéñšé ţô ţĥîš ôñé·</target>
         <note>ID: MetadataDisplay.Licenses.CreativeCommons.DerivativesWithShareAndShareAlike</note>
-        <note>See http://creativecommons.org/ to find out how this is normally translated in your language. What we're aiming for here is an easy to understand summary.</note>
-        <target xml:lang="fr" state="final">Cette création peut être adaptée ou complétée, mais l’œuvre ainsi modifiée ne peut être diffusée que sous une licence identique ou similaire à celle de la création originale.</target>
       </trans-unit>
-      <trans-unit id="MetadataDisplay.Licenses.CreativeCommons.NoDerivatives" sil:dynamic="true" approved="yes">
+      <trans-unit id="MetadataDisplay.Licenses.CreativeCommons.NoDerivatives" sil:dynamic="true">
         <source xml:lang="en">You may not make changes or build upon this work without permission.</source>
+        <target xml:lang="fr">Ýôû ɱàý ñôţ ɱàķé çĥàñĝéš ôŕ ƀûîļð ûþôñ ţĥîš ŵôŕķ ŵîţĥôûţ þéŕɱîššîôñ·</target>
         <note>ID: MetadataDisplay.Licenses.CreativeCommons.NoDerivatives</note>
-        <note>See http://creativecommons.org/ to find out how this is normally translated in your language. What we're aiming for here is an easy to understand summary.</note>
-        <target xml:lang="fr" state="final">Cette création ne peut être modifiée ou adaptée sans autorisation préalable.</target>
       </trans-unit>
-      <trans-unit id="MetadataDisplay.Licenses.CreativeCommons.NonCommercial" sil:dynamic="true" approved="yes">
+      <trans-unit id="MetadataDisplay.Licenses.CreativeCommons.NonCommercial" sil:dynamic="true">
         <source xml:lang="en">You may not use this work for commercial purposes.</source>
+        <target xml:lang="fr">Ýôû ɱàý ñôţ ûšé ţĥîš ŵôŕķ ƒôŕ çôɱɱéŕçîàļ þûŕþôšéš·</target>
         <note>ID: MetadataDisplay.Licenses.CreativeCommons.NonCommercial</note>
-        <note>See http://creativecommons.org/ to find out how this is normally translated in your language. What we're aiming for here is an easy to understand summary.</note>
-        <target xml:lang="fr" state="final">Cette création ne peut être utilisée à des fins commerciales.</target>
       </trans-unit>
-      <trans-unit id="MetadataDisplay.Licenses.CreativeCommons.PublicDomain" sil:dynamic="true" approved="yes">
+      <trans-unit id="MetadataDisplay.Licenses.CreativeCommons.PublicDomain" sil:dynamic="true">
         <source xml:lang="en">You can copy, modify, and distribute this work, even for commercial purposes, all without asking permission.</source>
+        <target xml:lang="fr">Ýôû çàñ çôþý، ɱôðîƒý، àñð ðîšţŕîƀûţé ţĥîš ŵôŕķ، éṽéñ ƒôŕ çôɱɱéŕçîàļ þûŕþôšéš، àļļ ŵîţĥôûţ àšķîñĝ þéŕɱîššîôñ·</target>
         <note>ID: MetadataDisplay.Licenses.CreativeCommons.PublicDomain</note>
-        <note>See http://creativecommons.org/ to find out how this is normally translated in your language. What we're aiming for here is an easy to understand summary.</note>
-        <target xml:lang="fr" state="final">On peut copier, modifier et distribuer ce travail, même à des fins commerciales, sans demander la permission.</target>
       </trans-unit>
-      <trans-unit id="MetadataDisplay.Licenses.NullLicense" sil:dynamic="true" approved="yes">
+      <trans-unit id="MetadataDisplay.Licenses.NullLicense" sil:dynamic="true">
         <source xml:lang="en">For permission to reuse, contact the copyright holder.</source>
+        <target xml:lang="fr">Ƒôŕ þéŕɱîššîôñ ţô ŕéûšé، çôñţàçţ ţĥé çôþýŕîĝĥţ ĥôļðéŕ·</target>
         <note>ID: MetadataDisplay.Licenses.NullLicense</note>
-        <note>This is used when all we have is a copyright, no other license.</note>
-        <target xml:lang="fr" state="final">Pour tout usage de cette création, contacter le détenteur de ses droits.</target>
       </trans-unit>
-      <trans-unit id="MetadataDisplay.NoLicense" approved="yes">
+      <trans-unit id="MetadataDisplay.NoLicense">
         <source xml:lang="en">No license specified</source>
+        <target xml:lang="fr">Ñô ļîçéñšé šþéçîƒîéð</target>
         <note>ID: MetadataDisplay.NoLicense</note>
-        <target xml:lang="fr" state="final">Aucune licence n'est spécifiée</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.AllowCommercialUse" approved="yes">
+      <trans-unit id="MetadataEditor.AllowCommercialUse">
         <source xml:lang="en">Allow commercial uses of your work?</source>
+        <target xml:lang="fr">Àļļôŵ çôɱɱéŕçîàļ ûšéš ôƒ ýôûŕ ŵôŕķ¿</target>
         <note>ID: MetadataEditor.AllowCommercialUse</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">Autoriser l'usage commercial de votre création ?</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.AllowDerivatives" approved="yes">
+      <trans-unit id="MetadataEditor.AllowDerivatives">
         <source xml:lang="en">Allow modifications of your work?</source>
+        <target xml:lang="fr">Àļļôŵ ɱôðîƒîçàţîôñš ôƒ ýôûŕ ŵôŕķ¿</target>
         <note>ID: MetadataEditor.AllowDerivatives</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">Autoriser que votre création soit modifiée ?</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.CopyrightHolder" approved="yes">
+      <trans-unit id="MetadataEditor.CopyrightHolder">
         <source xml:lang="en">Copyright Holder</source>
+        <target xml:lang="fr">Çôþýŕîĝĥţ Ĥôļðéŕ</target>
         <note>ID: MetadataEditor.CopyrightHolder</note>
-        <note>Obsolete as of Bloom 5.3 (moved to Bloom.xlf with a different ID)</note>
-        <target xml:lang="fr" state="final">Détenteur des Droits d'auteur</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.CopyrightYear" approved="yes">
+      <trans-unit id="MetadataEditor.CopyrightYear">
         <source xml:lang="en">Copyright Year</source>
+        <target xml:lang="fr">Çôþýŕîĝĥţ Ýéàŕ</target>
         <note>ID: MetadataEditor.CopyrightYear</note>
-        <note>Obsolete as of Bloom 5.3 (moved to Bloom.xlf with a different ID)</note>
-        <target xml:lang="fr" state="final">Année des Droits d'auteur</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.CreativeCommons" approved="yes">
+      <trans-unit id="MetadataEditor.CreativeCommons">
         <source xml:lang="en">Creative Commons</source>
+        <target xml:lang="fr">Çŕéàţîṽé Çôɱɱôñš</target>
         <note>ID: MetadataEditor.CreativeCommons</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">Creative Commons</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.CreativeCommons.Intergovernmental" approved="yes">
+      <trans-unit id="MetadataEditor.CreativeCommons.Intergovernmental">
         <source xml:lang="en">Intergovernmental Version</source>
+        <target xml:lang="fr">Îñţéŕĝôṽéŕñɱéñţàļ Ṽéŕšîôñ</target>
         <note>ID: MetadataEditor.CreativeCommons.Intergovernmental</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">Version intergouvernementale</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.CreatorLabel" approved="yes">
+      <trans-unit id="MetadataEditor.CreatorLabel">
         <source xml:lang="en">Creator</source>
+        <target xml:lang="fr">Çŕéàţôŕ</target>
         <note>ID: MetadataEditor.CreatorLabel</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">Créateur</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.CustomLicense" approved="yes">
+      <trans-unit id="MetadataEditor.CustomLicense">
         <source xml:lang="en">Custom</source>
+        <target xml:lang="fr">Çûšţôɱ</target>
         <note>ID: MetadataEditor.CustomLicense</note>
-        <note>Obsolete as of Bloom 5.3 (moved to Bloom.xlf with a different ID)</note>
-        <target xml:lang="fr" state="final">Personnalisation</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.License" approved="yes">
+      <trans-unit id="MetadataEditor.License">
         <source xml:lang="en">License</source>
+        <target xml:lang="fr">Ļîçéñšé</target>
         <note>ID: MetadataEditor.License</note>
-        <note>Obsolete as of Bloom 5.3 (moved to Bloom.xlf with a different ID)</note>
-        <target xml:lang="fr" state="final">Licence</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.PublicDomain" approved="yes">
+      <trans-unit id="MetadataEditor.PublicDomain">
         <source xml:lang="en">The copyright holder waives all rights</source>
+        <target xml:lang="fr">Ţĥé çôþýŕîĝĥţ ĥôļðéŕ ŵàîṽéš àļļ ŕîĝĥţš</target>
         <note>ID: MetadataEditor.PublicDomain</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">Le détenteur des droits d'auteur renonce à tous les droits</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.PublicDomain_ToolTip_" approved="yes">
+      <trans-unit id="MetadataEditor.PublicDomain_ToolTip_">
         <source xml:lang="en">The copyright holder waives all rights</source>
+        <target xml:lang="fr">Ţĥé çôþýŕîĝĥţ ĥôļðéŕ ŵàîṽéš àļļ ŕîĝĥţš</target>
         <note>ID: MetadataEditor.PublicDomain_ToolTip_</note>
-        <note>This tooltip string is identical to the string displayed in the dialog in case there is not enough room in the dialog to display the full string.</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">Le détenteur des droits d'auteur renonce à tous les droits</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.TitleNoCredit" approved="yes">
+      <trans-unit id="MetadataEditor.TitleNoCredit">
         <source xml:lang="en">Copyright and License</source>
+        <target xml:lang="fr">Çôþýŕîĝĥţ àñð Ļîçéñšé</target>
         <note>ID: MetadataEditor.TitleNoCredit</note>
-        <note>Obsolete as of Bloom 5.3 (moved to Bloom.xlf with a different ID)</note>
-        <target xml:lang="fr" state="final">Droits d'auteur et licence</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.TitleWithCredit" approved="yes">
+      <trans-unit id="MetadataEditor.TitleWithCredit">
         <source xml:lang="en">Credit, Copyright, and License</source>
+        <target xml:lang="fr">Çŕéðîţ، Çôþýŕîĝĥţ، àñð Ļîçéñšé</target>
         <note>ID: MetadataEditor.TitleWithCredit</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">Crédits, droits d'auteur et licence</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.UnknownLicense" approved="yes">
+      <trans-unit id="MetadataEditor.UnknownLicense">
         <source xml:lang="en">Contact the copyright holder for any permissions</source>
+        <target xml:lang="fr">Çôñţàçţ ţĥé çôþýŕîĝĥţ ĥôļðéŕ ƒôŕ àñý þéŕɱîššîôñš</target>
         <note>ID: MetadataEditor.UnknownLicense</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">Contacter le détenteur des droits d'auteur pour toute autorisation</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.UnknownLicense_ToolTip_" approved="yes">
+      <trans-unit id="MetadataEditor.UnknownLicense_ToolTip_">
         <source xml:lang="en">Contact the copyright holder for any permissions</source>
+        <target xml:lang="fr">Çôñţàçţ ţĥé çôþýŕîĝĥţ ĥôļðéŕ ƒôŕ àñý þéŕɱîššîôñš</target>
         <note>ID: MetadataEditor.UnknownLicense_ToolTip_</note>
-        <note>This tooltip string is identical to the string displayed in the dialog in case there is not enough room in the dialog to display the full string.</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">Contacter le détenteur des droits d'auteur pour toute autorisation</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.YesShareAlike" approved="yes">
+      <trans-unit id="MetadataEditor.YesShareAlike">
         <source xml:lang="en">Yes, as long as others share alike</source>
+        <target xml:lang="fr">Ýéš، àš ļôñĝ àš ôţĥéŕš šĥàŕé àļîķé</target>
         <note>ID: MetadataEditor.YesShareAlike</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">Oui, à condition que d'autres acceptent les mêmes conditions de partage</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.YesShareAlike_ToolTip_" approved="yes">
+      <trans-unit id="MetadataEditor.YesShareAlike_ToolTip_">
         <source xml:lang="en">Yes, as long as others share alike</source>
+        <target xml:lang="fr">Ýéš، àš ļôñĝ àš ôţĥéŕš šĥàŕé àļîķé</target>
         <note>ID: MetadataEditor.YesShareAlike_ToolTip_</note>
-        <note>This tooltip string is identical to the string displayed in the dialog in case there is not enough room in the dialog to display the full string.</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">Oui, à condition que d'autres acceptent les mêmes conditions de partage</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.additionalRequestsLabel" approved="yes">
+      <trans-unit id="MetadataEditor.additionalRequestsLabel">
         <source xml:lang="en">Additional Requests</source>
+        <target xml:lang="fr">Àððîţîôñàļ Ŕéǫûéšţš</target>
         <note>ID: MetadataEditor.additionalRequestsLabel</note>
-        <note>When you choose a Creative Commons License, this label shows over the text box at the bottom.</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">Requêtes supplémentaires</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.betterLinkLabel1" approved="yes">
+      <trans-unit id="MetadataEditor.betterLinkLabel1">
         <source xml:lang="en">more info</source>
+        <target xml:lang="fr">ɱôŕé îñƒô</target>
         <note>ID: MetadataEditor.betterLinkLabel1</note>
-        <note>The meaning of  "non-commercial" is vague but important. This hyperlink takes you somewhere that defines it.</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">plus d'informations</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.linkToPublicDomainCC0" approved="yes">
+      <trans-unit id="MetadataEditor.linkToPublicDomainCC0">
         <source xml:lang="en">about {0} Public Domain</source>
+        <target xml:lang="fr">àƀôûţ {0} Þûƀļîç Ðôɱàîñ</target>
         <note>ID: MetadataEditor.linkToPublicDomainCC0</note>
-        <note>{0} is replaced by an untranslatable abbreviation functioning as an adjective ("CC0")</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">concernant{0} Domaine Public</target>
       </trans-unit>
-      <trans-unit id="MetadataEditor.linkToWarningAboutRefiningCreativeCommons" approved="yes">
+      <trans-unit id="MetadataEditor.linkToWarningAboutRefiningCreativeCommons">
         <source xml:lang="en">Not Enforceable</source>
+        <target xml:lang="fr">Ñôţ Éñƒôŕçéàƀļé</target>
         <note>ID: MetadataEditor.linkToWarningAboutRefiningCreativeCommons</note>
-        <note>While this screen allows it, legally you can't enforce any additions to a creative commons license. This link takes you to the clause that says that. This link is visible only if you choose Creative Commons but then type in  the "Additional Request" box.</note>
-        <note>Obsolete as of Bloom 5.3</note>
-        <target xml:lang="fr" state="final">Pas susceptible d'être appliqué</target>
       </trans-unit>
-      <trans-unit id="ScriptsAndVariants.ScriptsAndVariantsDialog._cancelButton" approved="yes">
+      <trans-unit id="ScriptsAndVariants.ScriptsAndVariantsDialog._cancelButton">
         <source xml:lang="en">Cancel</source>
+        <target xml:lang="fr">Çàñçéļ</target>
         <note>ID: ScriptsAndVariants.ScriptsAndVariantsDialog._cancelButton</note>
-        <target xml:lang="fr" state="final">Annuler</target>
       </trans-unit>
-      <trans-unit id="ScriptsAndVariants.ScriptsAndVariantsDialog._okButton" approved="yes">
+      <trans-unit id="ScriptsAndVariants.ScriptsAndVariantsDialog._okButton">
         <source xml:lang="en">OK</source>
+        <target xml:lang="fr">ÔĶ</target>
         <note>ID: ScriptsAndVariants.ScriptsAndVariantsDialog._okButton</note>
-        <target xml:lang="fr" state="final">OK</target>
       </trans-unit>
-      <trans-unit id="ScriptsAndVariantsDialog.ScriptsAndVariants" approved="yes">
+      <trans-unit id="ScriptsAndVariantsDialog.ScriptsAndVariants">
         <source xml:lang="en">Script and Variant</source>
+        <target xml:lang="fr">Šçŕîþţ àñð Ṽàŕîàñţ</target>
         <note>ID: ScriptsAndVariantsDialog.ScriptsAndVariants</note>
-        <target xml:lang="fr" state="final">Écriture et variante</target>
       </trans-unit>
-      <trans-unit id="SettingsProtection.AlsoHideOthersNotice" approved="yes">
+      <trans-unit id="SettingsProtection.AlsoHideOthersNotice">
         <source xml:lang="en">This may also hide other buttons which are not needed by the non-advanced user.</source>
+        <target xml:lang="fr">Ţĥîš ɱàý àļšô ĥîðé ôţĥéŕ ƀûţţôñš ŵĥîçĥ àŕé ñôţ ñééðéð ƀý ţĥé ñôñ‐àðṽàñçéð ûšéŕ·</target>
         <note>ID: SettingsProtection.AlsoHideOthersNotice</note>
-        <target xml:lang="fr" state="final">Cela peut dissimuler d'autres boutons, qui ne sont utiles qu'aux utilisateurs avancés.</target>
       </trans-unit>
-      <trans-unit id="SettingsProtection.CtrlShiftHint" approved="yes">
+      <trans-unit id="SettingsProtection.CtrlShiftHint">
         <source xml:lang="en">The button will show up when you hold down the Ctrl and Shift keys together.</source>
+        <target xml:lang="fr">Ţĥé ƀûţţôñ ŵîļļ šĥôŵ ûþ ŵĥéñ ýôû ĥôļð ðôŵñ ţĥé Çţŕļ àñð Šĥîƒţ ķéýš ţôĝéţĥéŕ·</target>
         <note>ID: SettingsProtection.CtrlShiftHint</note>
-        <target xml:lang="fr" state="final">Le bouton apparaîtra en appuyant simultanément les touches Ctrl et Shift.</target>
       </trans-unit>
-      <trans-unit id="SettingsProtection.LauncherButtonLabel" approved="yes">
+      <trans-unit id="SettingsProtection.LauncherButtonLabel">
         <source xml:lang="en">Settings Protection...</source>
+        <target xml:lang="fr">Šéţţîñĝš Þŕôţéçţîôñ···</target>
         <note>ID: SettingsProtection.LauncherButtonLabel</note>
-        <note xml:lang="en">OLD TEXT (before 4.0): Settings...</note>
-        <target xml:lang="fr" state="final">Protection des paramètres...</target>
       </trans-unit>
-      <trans-unit id="SettingsProtection.NormallyHiddenCheckbox" approved="yes">
+      <trans-unit id="SettingsProtection.NormallyHiddenCheckbox">
         <source xml:lang="en">Hide the button that opens settings.</source>
+        <target xml:lang="fr">Ĥîðé ţĥé ƀûţţôñ ţĥàţ ôþéñš šéţţîñĝš·</target>
         <note>ID: SettingsProtection.NormallyHiddenCheckbox</note>
-        <target xml:lang="fr" state="final">Cacher le bouton qui ouvre les paramètres.</target>
       </trans-unit>
-      <trans-unit id="SettingsProtection.PasswordDialog.FactoryPassword" approved="yes">
+      <trans-unit id="SettingsProtection.PasswordDialog.FactoryPassword">
         <source xml:lang="en">Factory Password</source>
+        <target xml:lang="fr">Ƒàçţôŕý Þàššŵôŕð</target>
         <note>ID: SettingsProtection.PasswordDialog.FactoryPassword</note>
-        <target xml:lang="fr" state="final">Mot de passe par défaut</target>
       </trans-unit>
-      <trans-unit id="SettingsProtection.PasswordDialog.Password.Explanation" approved="yes">
+      <trans-unit id="SettingsProtection.PasswordDialog.Password.Explanation">
         <source xml:lang="en">To prevent accidental changes which could cause this tool to stop working for you, these settings have been locked.</source>
+        <target xml:lang="fr">Ţô þŕéṽéñţ àççîðéñţàļ çĥàñĝéš ŵĥîçĥ çôûļð çàûšé ţĥîš ţôôļ ţô šţôþ ŵôŕķîñĝ ƒôŕ ýôû، ţĥéšé šéţţîñĝš ĥàṽé ƀééñ ļôçķéð·</target>
         <note>ID: SettingsProtection.PasswordDialog.Password.Explanation</note>
-        <target xml:lang="fr" state="final">Ces paramètres sont bloqués, pour éviter toute modification par inadvertance, susceptible de forcer l'arrêt de cet outil.</target>
       </trans-unit>
-      <trans-unit id="SettingsProtection.PasswordDialog.SettingsPasswordWindowTitle" approved="yes">
+      <trans-unit id="SettingsProtection.PasswordDialog.SettingsPasswordWindowTitle">
         <source xml:lang="en">Settings Protection Password</source>
+        <target xml:lang="fr">Šéţţîñĝš Þŕôţéçţîôñ Þàššŵôŕð</target>
         <note>ID: SettingsProtection.PasswordDialog.SettingsPasswordWindowTitle</note>
-        <target xml:lang="fr" state="final">Paramètres de la protection par mot de passe</target>
       </trans-unit>
-      <trans-unit id="SettingsProtection.PasswordDialog.ShowCharactersCheckbox" approved="yes">
+      <trans-unit id="SettingsProtection.PasswordDialog.ShowCharactersCheckbox">
         <source xml:lang="en">Show Characters</source>
+        <target xml:lang="fr">Šĥôŵ Çĥàŕàçţéŕš</target>
         <note>ID: SettingsProtection.PasswordDialog.ShowCharactersCheckbox</note>
-        <target xml:lang="fr" state="final">Afficher les caractères</target>
       </trans-unit>
-      <trans-unit id="SettingsProtection.PasswordNotice" approved="yes">
+      <trans-unit id="SettingsProtection.PasswordNotice">
         <source xml:lang="en">Factory password for these settings is "{0}". If you forget it, you can always visit the {1} support page.</source>
+        <target xml:lang="fr">Ƒàçţôŕý þàššŵôŕð ƒôŕ ţĥéšé šéţţîñĝš îš "{0}"· Îƒ ýôû ƒôŕĝéţ îţ، ýôû çàñ àļŵàýš ṽîšîţ ţĥé {1} šûþþôŕţ þàĝé·</target>
         <note>ID: SettingsProtection.PasswordNotice</note>
-        <note>The localization for this should be kept in sync with "SettingsProtection.PasswordNoticeWithSupportUrl". Param 0: Factory password; Param 1: product name</note>
-        <target xml:lang="fr" state="final">Le mot de passe d'usine pour ces paramètres est "{0}". En cas d'oubli, vous pouvez toujours consulter la page de support {1}.</target>
       </trans-unit>
-      <trans-unit id="SettingsProtection.PasswordNoticeWithSupportUrl" approved="yes">
+      <trans-unit id="SettingsProtection.PasswordNoticeWithSupportUrl">
         <source xml:lang="en">Factory password for these settings is "{0}". If you forget it, you can always visit the {1} support page: {2}</source>
+        <target xml:lang="fr">Ƒàçţôŕý þàššŵôŕð ƒôŕ ţĥéšé šéţţîñĝš îš "{0}"· Îƒ ýôû ƒôŕĝéţ îţ، ýôû çàñ àļŵàýš ṽîšîţ ţĥé {1} šûþþôŕţ þàĝé∶ {2}</target>
         <note>ID: SettingsProtection.PasswordNoticeWithSupportUrl</note>
-        <note>The localization for this should be kept in sync with "SettingsProtection.PasswordNotice". Param 0: Factory password; Param 1: product name; Param 2: URL of support page</note>
-        <target xml:lang="fr" state="final">Le mot de passe d'usine pour ces paramètres est "{0}". Si vous l'oubliez, vous pouvez toujours consulter la page de support {1}: {2}</target>
       </trans-unit>
-      <trans-unit id="SettingsProtection.RequirePasswordCheckBox" approved="yes">
+      <trans-unit id="SettingsProtection.RequirePasswordCheckBox">
         <source xml:lang="en">Require the factory password to get into settings.</source>
+        <target xml:lang="fr">Ŕéǫûîŕé ţĥé ƒàçţôŕý þàššŵôŕð ţô ĝéţ îñţô šéţţîñĝš·</target>
         <note>ID: SettingsProtection.RequirePasswordCheckBox</note>
-        <target xml:lang="fr" state="final">Il faut le mot de passe par défaut pour accéder aux paramètres.</target>
       </trans-unit>
-      <trans-unit id="SettingsProtection.SettingProtectionDialogTitle" approved="yes">
+      <trans-unit id="SettingsProtection.SettingProtectionDialogTitle">
         <source xml:lang="en">Settings Protection</source>
+        <target xml:lang="fr">Šéţţîñĝš Þŕôţéçţîôñ</target>
         <note>ID: SettingsProtection.SettingProtectionDialogTitle</note>
-        <target xml:lang="fr" state="final">Protection des paramètres</target>
       </trans-unit>
-      <trans-unit id="ShowReleaseNotesDialog.WindowTitle" approved="yes">
+      <trans-unit id="ShowReleaseNotesDialog.WindowTitle">
         <source xml:lang="en">Release Notes</source>
+        <target xml:lang="fr">Ŕéļéàšé Ñôţéš</target>
         <note>ID: ShowReleaseNotesDialog.WindowTitle</note>
-        <target xml:lang="fr" state="final">Notes de version</target>
       </trans-unit>
-      <trans-unit id="VoiceIdentifierView.betterLabel1" approved="yes">
+      <trans-unit id="VoiceIdentifierView.betterLabel1">
         <source xml:lang="en">In applications which support this option, fields with this input system will be able to play and record voice.</source>
+        <target xml:lang="fr">Îñ àþþļîçàţîôñš ŵĥîçĥ šûþþôŕţ ţĥîš ôþţîôñ، ƒîéļðš ŵîţĥ ţĥîš îñþûţ šýšţéɱ ŵîļļ ƀé àƀļé ţô þļàý àñð ŕéçôŕð ṽôîçé·</target>
         <note>ID: VoiceIdentifierView.betterLabel1</note>
-        <note>Displayed if a user selects the voice special option in writing system setup</note>
-        <target xml:lang="fr" state="final">Dans les applications qui prennent en charge cette option, les champs dotés de ce système de saisie pourront lire et enregistrer des messages vocaux.</target>
       </trans-unit>
-      <trans-unit id="WSFontControl.Font" approved="yes">
+      <trans-unit id="WSFontControl.Font">
         <source xml:lang="en">&amp;Font:</source>
+        <target xml:lang="fr">&amp;Ƒôñţ∶</target>
         <note>ID: WSFontControl.Font</note>
-        <target xml:lang="fr" state="final">&amp;Police :</target>
       </trans-unit>
-      <trans-unit id="WSFontControl.FontNotAvailable" approved="yes">
+      <trans-unit id="WSFontControl.FontNotAvailable">
         <source xml:lang="en">(The selected font is not available on this machine. Using default.)</source>
+        <target xml:lang="fr">(Ţĥé šéļéçţéð ƒôñţ îš ñôţ àṽàîļàƀļé ôñ ţĥîš ɱàçĥîñé· Ûšîñĝ ðéƒàûļţ·)</target>
         <note>ID: WSFontControl.FontNotAvailable</note>
-        <target xml:lang="fr" state="final">(La police sélectionnée n'est pas disponible sur cet ordinateur. Utiliser la police par défaut.)</target>
       </trans-unit>
-      <trans-unit id="WSFontControl.RightToLeftWS" approved="yes">
+      <trans-unit id="WSFontControl.RightToLeftWS">
         <source xml:lang="en">This is a &amp;right to left writing system.</source>
+        <target xml:lang="fr">Ţĥîš îš à &amp;ŕîĝĥţ ţô ļéƒţ ŵŕîţîñĝ šýšţéɱ·</target>
         <note>ID: WSFontControl.RightToLeftWS</note>
-        <target xml:lang="fr" state="final">Il s'agit d'un système d'écriture de &amp;droite à gauche.</target>
       </trans-unit>
-      <trans-unit id="WSFontControl.Size" approved="yes">
+      <trans-unit id="WSFontControl.Size">
         <source xml:lang="en">&amp;Size:</source>
+        <target xml:lang="fr">&amp;Šîžé∶</target>
         <note>ID: WSFontControl.Size</note>
-        <target xml:lang="fr" state="final">&amp;Taille :</target>
       </trans-unit>
-      <trans-unit id="WSFontControl.TestArea" approved="yes">
+      <trans-unit id="WSFontControl.TestArea">
         <source xml:lang="en">&amp;Test Area:</source>
+        <target xml:lang="fr">&amp;Ţéšţ Àŕéà∶</target>
         <note>ID: WSFontControl.TestArea</note>
-        <target xml:lang="fr" state="final">&amp;Zone de test :</target>
       </trans-unit>
-      <trans-unit id="WSIdentifierView.betterLabel4" approved="yes">
+      <trans-unit id="WSIdentifierView.betterLabel4">
         <source xml:lang="en">Abbreviation</source>
+        <target xml:lang="fr">Àƀƀŕéṽîàţîôñ</target>
         <note>ID: WSIdentifierView.betterLabel4</note>
-        <note>In writing system setup general tab: label before abbreviation text box</note>
-        <target xml:lang="fr" state="final">Abréviation</target>
       </trans-unit>
-      <trans-unit id="WSIdentifierView.betterLabel5" approved="yes">
+      <trans-unit id="WSIdentifierView.betterLabel5">
         <source xml:lang="en">Special:</source>
+        <target xml:lang="fr">Šþéçîàļ∶</target>
         <note>ID: WSIdentifierView.betterLabel5</note>
-        <note>In writing system setup general tab:  Label before combo box with 'Special' choices</note>
-        <target xml:lang="fr" state="final">Spécial:</target>
       </trans-unit>
-      <trans-unit id="WSIdentifiers.IpaIdentifierView.Default" approved="yes">
+      <trans-unit id="WSIdentifiers.IpaIdentifierView.Default">
         <source xml:lang="en">Default</source>
+        <target xml:lang="fr">Ðéƒàûļţ</target>
         <note>ID: WSIdentifiers.IpaIdentifierView.Default</note>
-        <note>Choice for most users</note>
-        <target xml:lang="fr" state="final">Défaut</target>
       </trans-unit>
-      <trans-unit id="WSIdentifiers.IpaIdentifierView.Emic" approved="yes">
+      <trans-unit id="WSIdentifiers.IpaIdentifierView.Emic">
         <source xml:lang="en">Emic (uses phonology of the language)</source>
+        <target xml:lang="fr">Éɱîç (ûšéš þĥôñôļôĝý ôƒ ţĥé ļàñĝûàĝé)</target>
         <note>ID: WSIdentifiers.IpaIdentifierView.Emic</note>
-        <note>Only translate text inside of the parentheses ()</note>
-        <target xml:lang="fr" state="final">Emic (utilise la phonologie de la langue)</target>
       </trans-unit>
-      <trans-unit id="WSIdentifiers.IpaIdentifierView.Etic" approved="yes">
+      <trans-unit id="WSIdentifiers.IpaIdentifierView.Etic">
         <source xml:lang="en">Etic (raw phonetic transcription)</source>
+        <target xml:lang="fr">Éţîç (ŕàŵ þĥôñéţîç ţŕàñšçŕîþţîôñ)</target>
         <note>ID: WSIdentifiers.IpaIdentifierView.Etic</note>
-        <note>Only translate text inside of the parentheses ()</note>
-        <target xml:lang="fr" state="final">Etic (transcription phonétique brute)</target>
       </trans-unit>
-      <trans-unit id="WSKeyboardControl.KeyboardNotListed" approved="yes">
+      <trans-unit id="WSKeyboardControl.KeyboardNotListed">
         <source xml:lang="en">If the keyboard you need is not listed, click the appropriate link below to set it up</source>
+        <target xml:lang="fr">Îƒ ţĥé ķéýƀôàŕð ýôû ñééð îš ñôţ ļîšţéð، çļîçķ ţĥé àþþŕôþŕîàţé ļîñķ ƀéļôŵ ţô šéţ îţ ûþ</target>
         <note>ID: WSKeyboardControl.KeyboardNotListed</note>
-        <target xml:lang="fr" state="final">Si le clavier requis ne figure pas dans la liste, cliquez sur le lien adapté ci-dessous pour le configurer</target>
       </trans-unit>
-      <trans-unit id="WSKeyboardControl.KeyboardSettingsLink" approved="yes">
+      <trans-unit id="WSKeyboardControl.KeyboardSettingsLink">
         <source xml:lang="en">Windows keyboard settings</source>
+        <target xml:lang="fr">Ŵîñðôŵš ķéýƀôàŕð šéţţîñĝš</target>
         <note>ID: WSKeyboardControl.KeyboardSettingsLink</note>
-        <target xml:lang="fr" state="final">Paramètres de clavier Windows</target>
       </trans-unit>
-      <trans-unit id="WSKeyboardControl.KeyboardsAvailable" approved="yes">
+      <trans-unit id="WSKeyboardControl.KeyboardsAvailable">
         <source xml:lang="en">Available keyboards</source>
+        <target xml:lang="fr">Àṽàîļàƀļé ķéýƀôàŕðš</target>
         <note>ID: WSKeyboardControl.KeyboardsAvailable</note>
-        <target xml:lang="fr" state="final">Claviers disponibles</target>
       </trans-unit>
-      <trans-unit id="WSKeyboardControl.KeyboardsPreviouslyUsed" approved="yes">
+      <trans-unit id="WSKeyboardControl.KeyboardsPreviouslyUsed">
         <source xml:lang="en">Previously used keyboards</source>
+        <target xml:lang="fr">Þŕéṽîôûšļý ûšéð ķéýƀôàŕðš</target>
         <note>ID: WSKeyboardControl.KeyboardsPreviouslyUsed</note>
-        <target xml:lang="fr" state="final">Claviers déjà utilisés</target>
       </trans-unit>
-      <trans-unit id="WSKeyboardControl.KeymanConfigurationLink" approved="yes">
+      <trans-unit id="WSKeyboardControl.KeymanConfigurationLink">
         <source xml:lang="en">Keyman Configuration</source>
+        <target xml:lang="fr">Ķéýɱàñ Çôñƒîĝûŕàţîôñ</target>
         <note>ID: WSKeyboardControl.KeymanConfigurationLink</note>
-        <target xml:lang="fr" state="final">Configuration Keyman</target>
       </trans-unit>
-      <trans-unit id="WSKeyboardControl.KeymanNotInstalled" approved="yes">
+      <trans-unit id="WSKeyboardControl.KeymanNotInstalled">
         <source xml:lang="en">Keyman 5.0 or later is not Installed.</source>
+        <target xml:lang="fr">Ķéýɱàñ ⑤·ⓞ ôŕ ļàţéŕ îš ñôţ Îñšţàļļéð·</target>
         <note>ID: WSKeyboardControl.KeymanNotInstalled</note>
-        <target xml:lang="fr" state="final">Keyman 5.0 (ou une version ultérieure) n'est pas installée.</target>
       </trans-unit>
-      <trans-unit id="WSKeyboardControl.SelectKeyboardLabel" approved="yes">
+      <trans-unit id="WSKeyboardControl.SelectKeyboardLabel">
         <source xml:lang="en">Select the &amp;keyboard with which to type {0} text</source>
+        <target xml:lang="fr">Šéļéçţ ţĥé &amp;ķéýƀôàŕð ŵîţĥ ŵĥîçĥ ţô ţýþé {0} ţéẋţ</target>
         <note>ID: WSKeyboardControl.SelectKeyboardLabel</note>
-        <target xml:lang="fr" state="final">Sélectionnez le &amp;clavier avec lequel vous voulez écrire du texte {0}</target>
       </trans-unit>
-      <trans-unit id="WSKeyboardControl.SetupKeyboards" approved="yes">
+      <trans-unit id="WSKeyboardControl.SetupKeyboards">
         <source xml:lang="en">Set up keyboards</source>
+        <target xml:lang="fr">Šéţ ûþ ķéýƀôàŕðš</target>
         <note>ID: WSKeyboardControl.SetupKeyboards</note>
-        <target xml:lang="fr" state="final">Configurer les claviers</target>
       </trans-unit>
-      <trans-unit id="WSKeyboardControl.TestAreaCaption" approved="yes">
+      <trans-unit id="WSKeyboardControl.TestAreaCaption">
         <source xml:lang="en">&amp;Test Area (Use this area to type something to test out your keyboard.)</source>
+        <target xml:lang="fr">&amp;Ţéšţ Àŕéà (Ûšé ţĥîš àŕéà ţô ţýþé šôɱéţĥîñĝ ţô ţéšţ ôûţ ýôûŕ ķéýƀôàŕð·)</target>
         <note>ID: WSKeyboardControl.TestAreaCaption</note>
-        <target xml:lang="fr" state="final">&amp;Zone de test (Utilisez cette zone pour tester votre clavier en tapant quelques lettres.)</target>
       </trans-unit>
-      <trans-unit id="Warning" approved="yes">
+      <trans-unit id="Warning">
         <source xml:lang="en">Warning</source>
+        <target xml:lang="fr">Ŵàŕñîñĝ</target>
         <note>ID: Warning</note>
-        <target xml:lang="fr" state="final">Avertissement</target>
       </trans-unit>
-      <trans-unit id="WritingSystemSetupView.UnableToConnectToSldrCaption" approved="yes">
+      <trans-unit id="WritingSystemSetupView.UnableToConnectToSldrCaption">
         <source xml:lang="en">Unable to connect to SLDR</source>
+        <target xml:lang="fr">Ûñàƀļé ţô çôññéçţ ţô ŠĻÐŔ</target>
         <note>ID: WritingSystemSetupView.UnableToConnectToSldrCaption</note>
-        <target xml:lang="fr" state="final">Impossible de se connecter à SLDR</target>
       </trans-unit>
-      <trans-unit id="WritingSystemSetupView.UnableToConnectToSldrText" approved="yes">
+      <trans-unit id="WritingSystemSetupView.UnableToConnectToSldrText">
         <source xml:lang="en">The application is unable to connect to the SIL Locale Data Repository to retrieve the latest information about this language. If you create this writing system, the default settings might be incorrect or out of date. Are you sure you want to create a new writing system?</source>
+        <target xml:lang="fr">Ţĥé àþþļîçàţîôñ îš ûñàƀļé ţô çôññéçţ ţô ţĥé ŠÎĻ Ļôçàļé Ðàţà Ŕéþôšîţôŕý ţô ŕéţŕîéṽé ţĥé ļàţéšţ îñƒôŕɱàţîôñ àƀôûţ ţĥîš ļàñĝûàĝé· Îƒ ýôû çŕéàţé ţĥîš ŵŕîţîñĝ šýšţéɱ، ţĥé ðéƒàûļţ šéţţîñĝš ɱîĝĥţ ƀé îñçôŕŕéçţ ôŕ ôûţ ôƒ ðàţé· Àŕé ýôû šûŕé ýôû ŵàñţ ţô çŕéàţé à ñéŵ ŵŕîţîñĝ šýšţéɱ¿</target>
         <note>ID: WritingSystemSetupView.UnableToConnectToSldrText</note>
-        <target xml:lang="fr" state="final">L'application n'arrive pas à se connecter au référentiel de données régionales SIL pour extraire les dernières informations disponibles sur cette langue. Si on veut créer une nouvelle orthographe, il se pourrait que les paramètres par défaut soient erronés ou obsolètes. Êtes-vous sûr de vouloir créer une nouvelle orthographe ?</target>
       </trans-unit>
-      <trans-unit id="XkbKeyboardAdaptor.MissingKeyboard" approved="yes">
+      <trans-unit id="XkbKeyboardAdaptor.MissingKeyboard">
         <source xml:lang="en">[Missing] {0} ({1})</source>
+        <target xml:lang="fr">[Missing] {0} ({1})</target>
         <note>ID: XkbKeyboardAdaptor.MissingKeyboard</note>
-        <target xml:lang="fr" state="final">[Manquant] {0} ({1})</target>
       </trans-unit>
     </body>
   </file>

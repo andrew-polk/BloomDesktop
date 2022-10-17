@@ -2,76 +2,76 @@
 <xliff xmlns:html="http://www.w3.org/TR/html" xmlns:sil="http://sil.org/software/XLiff" xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
   <file original="Publish-Android-Troubleshooting-en.htm" datatype="html" source-language="en" target-language="fr">
     <body>
-      <trans-unit id="android.publish.trouble.tips" approved="yes">
+      <trans-unit id="android.publish.trouble.tips">
         <source xml:lang="en">Troubleshooting Tips for Android Publishing</source>
-        <target xml:lang="fr" state="final">Astuces pour résoudre certains problèmes lors de la publication sous Android</target>
+        <target xml:lang="fr">Ţŕôûƀļéšĥôôţîñĝ Ţîþš ƒôŕ Àñðŕôîð Þûƀļîšĥîñĝ</target>
         <note>ID: android.publish.trouble.tips</note>
       </trans-unit>
-      <trans-unit id="android.publish.wifi" approved="yes">
+      <trans-unit id="android.publish.wifi">
         <source xml:lang="en">Share over Wi-Fi</source>
-        <target xml:lang="fr" state="final">Partager sur le réseau WiFi</target>
+        <target xml:lang="fr">Šĥàŕé ôṽéŕ Ŵî‐Ƒî</target>
         <note>ID: android.publish.wifi</note>
       </trans-unit>
-      <trans-unit id="android.publish.wifi.unseen" approved="yes">
+      <trans-unit id="android.publish.wifi.unseen">
         <source xml:lang="en">Problem: Android Device is not seeing book advertisements</source>
-        <target xml:lang="fr" state="final">Problème ‎: l'appareil Android ne voit aucune publicité pour les livres</target>
+        <target xml:lang="fr">Þŕôƀļéɱ∶ Àñðŕôîð Ðéṽîçé îš ñôţ šééîñĝ ƀôôķ àðṽéŕţîšéɱéñţš</target>
         <note>ID: android.publish.wifi.unseen</note>
       </trans-unit>
-      <trans-unit id="android.publish.wifi.run.receive" approved="yes">
+      <trans-unit id="android.publish.wifi.run.receive">
         <source xml:lang="en">When using this method, you need to run Bloom Reader, open its menu, and choose "Receive from Wi-Fi".</source>
-        <target xml:lang="fr" state="final">Avec cette méthode, vous devez lancer Bloom Reader, ouvrir son menu et choisir " Receive from WiFi" "(« Recevoir par le WiFi »).</target>
+        <target xml:lang="fr">Ŵĥéñ ûšîñĝ ţĥîš ɱéţĥôð، ýôû ñééð ţô ŕûñ Ɓļôôɱ Ŕéàðéŕ، ôþéñ îţš ɱéñû، àñð çĥôôšé "Ŕéçéîṽé ƒŕôɱ Ŵî‐Ƒî"·</target>
         <note>ID: android.publish.wifi.run.receive</note>
       </trans-unit>
-      <trans-unit id="android.publish.wifi.receive.from" approved="yes">
+      <trans-unit id="android.publish.wifi.receive.from">
         <source xml:lang="en">Make sure the device is in the "Receive from Wi-Fi" screen</source>
-        <target xml:lang="fr" state="final">Assurez-vous que l'appareil est en train de montrer l'écran "Receive from WiFi" (Recevoir par le WiFi)</target>
+        <target xml:lang="fr">Ṁàķé šûŕé ţĥé ðéṽîçé îš îñ ţĥé "Ŕéçéîṽé ƒŕôɱ Ŵî‐Ƒî" šçŕééñ</target>
         <note>ID: android.publish.wifi.receive.from</note>
       </trans-unit>
-      <trans-unit id="android.publish.wifi.same.network" approved="yes">
+      <trans-unit id="android.publish.wifi.same.network">
         <source xml:lang="en">Make sure the computer and device are on the same Wi-Fi network. A computer plugged in via cable to the Wi-Fi router still may be on its own network. It is technically possible to connect wired networks to be able to be on the same local subnet as Wi-Fi, but the Bloom team will not be able to provide any help in setting that up, sorry.</source>
-        <target xml:lang="fr" state="final">Assurez-vous que l'ordinateur et l'appareil sont sur le même réseau WiFi. Un ordinateur connecté par câble au routeur WiFi peut continuer à fonctionner sur son propre réseau. Il est techniquement possible de connecter des réseaux filaires pour être sur un même sous-réseau local tel que le WiFi mais, malheureusement, l'équipe Bloom ne pourra pas vous aider à le configurer.</target>
+        <target xml:lang="fr">Ṁàķé šûŕé ţĥé çôɱþûţéŕ àñð ðéṽîçé àŕé ôñ ţĥé šàɱé Ŵî‐Ƒî ñéţŵôŕķ· À çôɱþûţéŕ þļûĝĝéð îñ ṽîà çàƀļé ţô ţĥé Ŵî‐Ƒî ŕôûţéŕ šţîļļ ɱàý ƀé ôñ îţš ôŵñ ñéţŵôŕķ· Îţ îš ţéçĥñîçàļļý þôššîƀļé ţô çôññéçţ ŵîŕéð ñéţŵôŕķš ţô ƀé àƀļé ţô ƀé ôñ ţĥé šàɱé ļôçàļ šûƀñéţ àš Ŵî‐Ƒî، ƀûţ ţĥé Ɓļôôɱ ţéàɱ ŵîļļ ñôţ ƀé àƀļé ţô þŕôṽîðé àñý ĥéļþ îñ šéţţîñĝ ţĥàţ ûþ، šôŕŕý·</target>
         <note>ID: android.publish.wifi.same.network</note>
       </trans-unit>
-      <trans-unit id="android.publish.wifi.firewalls" approved="yes">
+      <trans-unit id="android.publish.wifi.firewalls">
         <source xml:lang="en">Make sure your computer doesn't have a firewall that is interfering. The windows Firewall will display when you first start advertising a book. If you said "No" to that, it might not ever ask you again. If you have additional 3rd party firewalls installed, try disabling them. Bloom advertises a book by broadcasting on the local net via UDP on port 5913, and Bloom Reader requests a book via port 5915.</source>
-        <target xml:lang="fr" state="final">Assurez-vous que votre ordinateur n'a pas un pare-feu qui interfère. Le pare-feu Windows s'affichera la première fois où vous vous mettez à faire de la publicité pour votre livre. Si vous avez répondu "Non", vous courez le risque que votre système ne vous le demande plus jamais. Si d'autres pare-feu sont installés, essayez de les désactiver. Bloom fait la pub pour un livre en émettant sur le réseau local via l'UDP au port 5913 et Bloom Reader demande un livre via le port 5915.</target>
+        <target xml:lang="fr">Ṁàķé šûŕé ýôûŕ çôɱþûţéŕ ðôéšñ'ţ ĥàṽé à ƒîŕéŵàļļ ţĥàţ îš îñţéŕƒéŕîñĝ· Ţĥé ŵîñðôŵš Ƒîŕéŵàļļ ŵîļļ ðîšþļàý ŵĥéñ ýôû ƒîŕšţ šţàŕţ àðṽéŕţîšîñĝ à ƀôôķ· Îƒ ýôû šàîð "Ñô" ţô ţĥàţ، îţ ɱîĝĥţ ñôţ éṽéŕ àšķ ýôû àĝàîñ· Îƒ ýôû ĥàṽé àððîţîôñàļ ③ŕð þàŕţý ƒîŕéŵàļļš îñšţàļļéð، ţŕý ðîšàƀļîñĝ ţĥéɱ· Ɓļôôɱ àðṽéŕţîšéš à ƀôôķ ƀý ƀŕôàðçàšţîñĝ ôñ ţĥé ļôçàļ ñéţ ṽîà ÛÐÞ ôñ þôŕţ ⑤⑨①③، àñð Ɓļôôɱ Ŕéàðéŕ ŕéǫûéšţš à ƀôôķ ṽîà þôŕţ ⑤⑨①⑤·</target>
         <note>ID: android.publish.wifi.firewalls</note>
       </trans-unit>
-      <trans-unit id="android.publish.usb" approved="yes">
+      <trans-unit id="android.publish.usb">
         <source xml:lang="en">Send Over USB Cable</source>
-        <target xml:lang="fr" state="final">Envoyer via un câble USB</target>
+        <target xml:lang="fr">Šéñð Ôṽéŕ ÛŠƁ Çàƀļé</target>
         <note>ID: android.publish.usb</note>
       </trans-unit>
-      <trans-unit id="android.publish.usb.not.connect" approved="yes">
+      <trans-unit id="android.publish.usb.not.connect">
         <source xml:lang="en">Problem: Bloom is not connecting to my device</source>
-        <target xml:lang="fr" state="final">Problème‎: Bloom ne se connecte pas à mon appareil</target>
+        <target xml:lang="fr">Þŕôƀļéɱ∶ Ɓļôôɱ îš ñôţ çôññéçţîñĝ ţô ɱý ðéṽîçé</target>
         <note>ID: android.publish.usb.not.connect</note>
       </trans-unit>
-      <trans-unit id="android.publish.usb.consider.wifi" approved="yes">
+      <trans-unit id="android.publish.usb.consider.wifi">
         <source xml:lang="en">
           <g id="genid-1" ctype="x-html-p">We have found this method to be problematic with many devices, so consider using the Wi-Fi method even if you are only working with a single device.</g>
         </source>
-        <target xml:lang="fr" state="final"><g id="genid-1" ctype="x-html-p">Nous avons constaté que cette méthode pose problème pour de nombreux appareils. Par conséquent, pensez à utiliser la méthode WiFi, même si vous ne travaillez que sur un seul appareil.</g></target>
+        <target xml:lang="fr"><g id="genid-1" ctype="x-html-p">Ŵé ĥàṽé ƒôûñð ţĥîš ɱéţĥôð ţô ƀé þŕôƀļéɱàţîç ŵîţĥ ɱàñý ðéṽîçéš، šô çôñšîðéŕ ûšîñĝ ţĥé Ŵî‐Ƒî ɱéţĥôð éṽéñ îƒ ýôû àŕé ôñļý ŵôŕķîñĝ ŵîţĥ à šîñĝļé ðéṽîçé·</g></target>
         <note>ID: android.publish.usb.consider.wifi</note>
       </trans-unit>
       <trans-unit id="android.publish.usb.automatic">
         <source xml:lang="en">When using this method the first time, you may need to go to the Bloom Reader menu, do "Receive from USB" and give the app permission to use the Bloom folder. After that, you should not have to go into any special mode to receive books. Just run Bloom Reader. Books should automatically appear when they are transferred.</source>
-        <target xml:lang="fr" state="translated">Quand vous utilisez cette méthode, vous n'avez pas besoin d'aller dans un mode spécial pour recevoir des livres. Il vous suffit de lancer Bloom Reader. Les livres apparaissent automatiquement dès leur transfert.</target>
+        <target xml:lang="fr">Ŵĥéñ ûšîñĝ ţĥîš ɱéţĥôð ţĥé ƒîŕšţ ţîɱé، ýôû ɱàý ñééð ţô ĝô ţô ţĥé Ɓļôôɱ Ŕéàðéŕ ɱéñû، ðô "Ŕéçéîṽé ƒŕôɱ ÛŠƁ" àñð ĝîṽé ţĥé àþþ þéŕɱîššîôñ ţô ûšé ţĥé Ɓļôôɱ ƒôļðéŕ· Àƒţéŕ ţĥàţ، ýôû šĥôûļð ñôţ ĥàṽé ţô ĝô îñţô àñý šþéçîàļ ɱôðé ţô ŕéçéîṽé ƀôôķš· Ĵûšţ ŕûñ Ɓļôôɱ Ŕéàðéŕ· Ɓôôķš šĥôûļð àûţôɱàţîçàļļý àþþéàŕ ŵĥéñ ţĥéý àŕé ţŕàñšƒéŕŕéð·</target>
         <note>ID: android.publish.usb.automatic</note>
       </trans-unit>
-      <trans-unit id="android.publish.usb.uses.mtp" approved="yes">
+      <trans-unit id="android.publish.usb.uses.mtp">
         <source xml:lang="en">Some Android devices have multiple modes they can be in when connected to a computer. Some will ask you as soon as you connect the cable to the computer. Bloom will be trying to talk to the device using a protocol called "MTP". If you're not sure that your device is connecting using MTP, try googling the name of your device + "MTP".</source>
-        <target xml:lang="fr" state="final">Certains appareils Android ont différents modes pour se connecter à un ordinateur. Certains vous apparaîtront dès que vous les avez branchés à l'ordinateur. Bloom va essayer d'entrer en contact avec l'appareil au moyen du protocole "MTP". Si vous ignorez si votre appareil se connecte au moyen de ce protocole, taper dans Google le nom de votre appareil + "MTP".</target>
+        <target xml:lang="fr">Šôɱé Àñðŕôîð ðéṽîçéš ĥàṽé ɱûļţîþļé ɱôðéš ţĥéý çàñ ƀé îñ ŵĥéñ çôññéçţéð ţô à çôɱþûţéŕ· Šôɱé ŵîļļ àšķ ýôû àš šôôñ àš ýôû çôññéçţ ţĥé çàƀļé ţô ţĥé çôɱþûţéŕ· Ɓļôôɱ ŵîļļ ƀé ţŕýîñĝ ţô ţàļķ ţô ţĥé ðéṽîçé ûšîñĝ à þŕôţôçôļ çàļļéð "ṀŢÞ"· Îƒ ýôû'ŕé ñôţ šûŕé ţĥàţ ýôûŕ ðéṽîçé îš çôññéçţîñĝ ûšîñĝ ṀŢÞ، ţŕý ĝôôĝļîñĝ ţĥé ñàɱé ôƒ ýôûŕ ðéṽîçé ⁺ "ṀŢÞ"·</target>
         <note>ID: android.publish.usb.uses.mtp</note>
       </trans-unit>
-      <trans-unit id="android.publish.usb.windows" approved="yes">
+      <trans-unit id="android.publish.usb.windows">
         <source xml:lang="en">The device should be showing up in Windows File Explorer (this feature is Windows-only)</source>
-        <target xml:lang="fr" state="final">L'appareil doit apparaître dans l'Explorateur de Windows ‎(cette fonctionnalité n'existe que sur Windows‎)</target>
+        <target xml:lang="fr">Ţĥé ðéṽîçé šĥôûļð ƀé šĥôŵîñĝ ûþ îñ Ŵîñðôŵš Ƒîļé Éẋþļôŕéŕ (ţĥîš ƒéàţûŕé îš Ŵîñðôŵš‐ôñļý)</target>
         <note>ID: android.publish.usb.windows</note>
       </trans-unit>
-      <trans-unit id="android.publish.usb.cable.or.port" approved="yes">
+      <trans-unit id="android.publish.usb.cable.or.port">
         <source xml:lang="en">Try a different cable, or a different USB port.</source>
-        <target xml:lang="fr" state="final">Essayez un autre câble ou un port USB différent.</target>
+        <target xml:lang="fr">Ţŕý à ðîƒƒéŕéñţ çàƀļé، ôŕ à ðîƒƒéŕéñţ ÛŠƁ þôŕţ·</target>
         <note>ID: android.publish.usb.cable.or.port</note>
       </trans-unit>
     </body>

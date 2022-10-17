@@ -2,29 +2,29 @@
 <xliff xmlns:html="http://www.w3.org/TR/html" xmlns:sil="http://sil.org/software/XLiff" xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
   <file original="Publish-WiFi-Network-en.htm" datatype="html" source-language="en" target-language="fr">
     <body>
-      <trans-unit id="publish.help.tips.tempWiFi.title" approved="yes">
+      <trans-unit id="publish.help.tips.tempWiFi.title">
         <source xml:lang="en">Ways to make a temporary Wi-Fi Network</source>
-        <target xml:lang="fr" state="final">Options pour créer un réseau Wi-Fi temporaire</target>
+        <target xml:lang="fr">Ŵàýš ţô ɱàķé à ţéɱþôŕàŕý Ŵî‐Ƒî Ñéţŵôŕķ</target>
         <note>ID: publish.help.tips.tempWiFi.title</note>
       </trans-unit>
-      <trans-unit id="publish.help.tips.tempWiFi.hotspot" approved="yes">
+      <trans-unit id="publish.help.tips.tempWiFi.hotspot">
         <source xml:lang="en">Start a phone hotspot</source>
-        <target xml:lang="fr" state="final">Démarrer un hotspot téléphonique</target>
+        <target xml:lang="fr">Šţàŕţ à þĥôñé ĥôţšþôţ</target>
         <note>ID: publish.help.tips.tempWiFi.hotspot</note>
       </trans-unit>
-      <trans-unit id="publish.help.tips.tempWiFi.hotspot.text" approved="yes">
+      <trans-unit id="publish.help.tips.tempWiFi.hotspot.text">
         <source xml:lang="en">Many mobile phones have a feature called a 'hotspot' that creates a Wi-Fi network. First disconnect from the mobile network (so that there are no data charges). Next, enable the hotspot. Finally, set your laptop and other phones to join that network.</source>
-        <target xml:lang="fr" state="final">De nombreux téléphones portables sont dotés d'une fonction appelée "hotspot" qui crée un réseau Wi-Fi. D'abord déconnectez-vous du réseau mobile (afin d'éviter des frais de transmission de données). Ensuite, activez le hotspot. Enfin, configurez votre ordinateur portable et d'autres téléphones pour qu'ils rejoignent ce réseau.</target>
+        <target xml:lang="fr">Ṁàñý ɱôƀîļé þĥôñéš ĥàṽé à ƒéàţûŕé çàļļéð à 'ĥôţšþôţ' ţĥàţ çŕéàţéš à Ŵî‐Ƒî ñéţŵôŕķ· Ƒîŕšţ ðîšçôññéçţ ƒŕôɱ ţĥé ɱôƀîļé ñéţŵôŕķ (šô ţĥàţ ţĥéŕé àŕé ñô ðàţà çĥàŕĝéš)· Ñéẋţ، éñàƀļé ţĥé ĥôţšþôţ· Ƒîñàļļý، šéţ ýôûŕ ļàþţôþ àñð ôţĥéŕ þĥôñéš ţô ĵôîñ ţĥàţ ñéţŵôŕķ·</target>
         <note>ID: publish.help.tips.tempWiFi.hotspot.text</note>
       </trans-unit>
-      <trans-unit id="publish.help.tips.tempWiFi.hostednetwork" approved="yes">
+      <trans-unit id="publish.help.tips.tempWiFi.hostednetwork">
         <source xml:lang="en">Start a network using your laptop</source>
-        <target xml:lang="fr" state="final">Créer un réseau à partir de votre ordinateur portable</target>
+        <target xml:lang="fr">Šţàŕţ à ñéţŵôŕķ ûšîñĝ ýôûŕ ļàþţôþ</target>
         <note>ID: publish.help.tips.tempWiFi.hostednetwork</note>
       </trans-unit>
-      <trans-unit id="publish.help.tips.tempWiFi.hostednetwork.text" approved="yes">
+      <trans-unit id="publish.help.tips.tempWiFi.hostednetwork.text">
         <source xml:lang="en">Windows 10 laptops can also create local Wi-Fi networks. Do a web search for "windows netsh hostednetwork". If your laptop does not support this, you can get inexpensive USB Wi-Fi adaptors that do. When shopping, make sure the adaptor supports "hosted network".</source>
-        <target xml:lang="fr" state="final">Les ordinateurs portables Windows 10 peuvent également créer des réseaux Wi-Fi locaux. Faites une recherche sur le web pour "windows netsh hostednetwork". Si votre ordinateur portable ne prend pas en charge cette fonction, vous pouvez vous procurer un adaptateur Wi-Fi USB bon marché pour ce faire. Lorsque vous faites l'achat, assurez-vous que l'adaptateur prend en charge le "réseau hébergé".</target>
+        <target xml:lang="fr">Ŵîñðôŵš ①ⓞ ļàþţôþš çàñ àļšô çŕéàţé ļôçàļ Ŵî‐Ƒî ñéţŵôŕķš· Ðô à ŵéƀ šéàŕçĥ ƒôŕ "ŵîñðôŵš ñéţšĥ ĥôšţéðñéţŵôŕķ"· Îƒ ýôûŕ ļàþţôþ ðôéš ñôţ šûþþôŕţ ţĥîš، ýôû çàñ ĝéţ îñéẋþéñšîṽé ÛŠƁ Ŵî‐Ƒî àðàþţôŕš ţĥàţ ðô· Ŵĥéñ šĥôþþîñĝ، ɱàķé šûŕé ţĥé àðàþţôŕ šûþþôŕţš "ĥôšţéð ñéţŵôŕķ"·</target>
         <note>ID: publish.help.tips.tempWiFi.hostednetwork.text</note>
       </trans-unit>
     </body>
