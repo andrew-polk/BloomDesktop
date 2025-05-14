@@ -102,6 +102,21 @@ namespace Bloom.SafeXml
                 return GetClasses().Contains(className);
         }
 
+        public bool HasAncestorWithClass(string className)
+        {
+            lock (_doc.Lock)
+            {
+                var node = ParentNode as SafeXmlElement;
+                while (node != null)
+                {
+                    if (node.HasClass(className))
+                        return true;
+                    node = node.ParentNode as SafeXmlElement;
+                }
+                return false;
+            }
+        }
+
         public static SafeXmlElement[] GetAllDivsWithClass(
             SafeXmlElement containerElement,
             string className

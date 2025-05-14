@@ -1140,12 +1140,9 @@ namespace Bloom.Book
                 .Where(div => !string.IsNullOrEmpty(div.ParentNode.GetAttribute("class")))
                 // At least up through 4.7, bloom-ignoreChildrenForBookLanguageList is used to prevent counting localized
                 // headers in comprehension quiz as languages of the book.
-                .Where(
-                    div =>
-                        !div.ParentNode
-                            .GetAttribute("class")
-                            .Contains("bloom-ignoreChildrenForBookLanguageList")
-                )
+                // And, as of 6.2, for game pages. At that time, we changed it from meaning direct children to descendants
+                // so we could put the class on the page.
+                .Where(div => !div.HasAncestorWithClass("bloom-ignoreChildrenForBookLanguageList"))
                 .Where(
                     div =>
                         div.GetAttribute("class")

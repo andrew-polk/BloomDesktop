@@ -183,5 +183,52 @@ namespace BloomTests.SafeXml
             var italics = doc.SafeSelectNodes("//i")[0] as SafeXmlElement;
             Assert.That(italics.InnerText, Is.EqualTo("nice"));
         }
+
+        [Test]
+        public void HasAncestorWithClass_ParentHasClass_ReturnsTrue()
+        {
+            var doc = SafeXmlDocument.Create();
+            var parent = doc.CreateElement("parent");
+            parent.SetAttribute("class", "target");
+            var child = doc.CreateElement("child");
+            parent.AppendChild(child);
+
+            Assert.That(child.HasAncestorWithClass("target"), Is.True);
+        }
+
+        [Test]
+        public void HasAncestorWithClass_GrandparentHasClass_ReturnsTrue()
+        {
+            var doc = SafeXmlDocument.Create();
+            var grandparent = doc.CreateElement("grandparent");
+            grandparent.SetAttribute("class", "target");
+            var parent = doc.CreateElement("parent");
+            grandparent.AppendChild(parent);
+            var child = doc.CreateElement("child");
+            parent.AppendChild(child);
+
+            Assert.That(child.HasAncestorWithClass("target"), Is.True);
+        }
+
+        [Test]
+        public void HasAncestorWithClass_NoAncestorHasClass_ReturnsFalse()
+        {
+            var doc = SafeXmlDocument.Create();
+            var parent = doc.CreateElement("parent");
+            var child = doc.CreateElement("child");
+            parent.AppendChild(child);
+
+            Assert.That(child.HasAncestorWithClass("target"), Is.False);
+        }
+
+        [Test]
+        public void HasAncestorWithClass_SelfHasClassButNoAncestor_ReturnsFalse()
+        {
+            var doc = SafeXmlDocument.Create();
+            var element = doc.CreateElement("element");
+            element.SetAttribute("class", "target");
+
+            Assert.That(element.HasAncestorWithClass("target"), Is.False);
+        }
     }
 }
