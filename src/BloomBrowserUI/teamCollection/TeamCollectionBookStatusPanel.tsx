@@ -407,7 +407,17 @@ export const TeamCollectionBookStatusPanel: React.FunctionComponent<IBookTeamCol
                                 }
                             );
                         else {
-                            showRegistrationDialog(); // component and parameters in CollectionsTabPane
+                            showRegistrationDialog({
+                                mayChangeEmail: true,
+                                registrationIsOptional: false,
+                                emailRequiredForTeamCollection: true,
+                                onSave: isValidEmail => {
+                                    if (isValidEmail)
+                                        post(
+                                            "teamCollection/attemptLockOfCurrentBook"
+                                        );
+                                }
+                            });
                             // We can't setBusy after the dialog closes because no access to setBusy in the onSave() parameter
                             setBusy(false);
                         }

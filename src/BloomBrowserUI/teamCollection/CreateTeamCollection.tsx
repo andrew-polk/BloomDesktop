@@ -97,7 +97,19 @@ export const CreateTeamCollectionDialog: React.FunctionComponent<{
     function tryToCreate() {
         if (emailExists)
             postString("teamCollection/createTeamCollection", repoFolderPath);
-        else showRegistrationDialog(); // the onSave callback below will try To Create again
+        else
+            showRegistrationDialog({
+                mayChangeEmail: true,
+                registrationIsOptional: false,
+                emailRequiredForTeamCollection: true,
+                onSave: isValidEmail => {
+                    if (isValidEmail)
+                        postString(
+                            "teamCollection/createTeamCollection",
+                            repoFolderPath
+                        );
+                }
+            });
     }
 
     return (
@@ -203,18 +215,7 @@ export const CreateTeamCollectionDialog: React.FunctionComponent<{
                     onClick_DEPRECATED={() => post("common/closeReactDialog")}
                 />
             </DialogBottomButtons>
-            <RegistrationDialogLauncher
-                mayChangeEmail={true}
-                registrationIsOptional={false}
-                emailRequiredForTeamCollection={true}
-                onSave={isValidEmail => {
-                    if (isValidEmail)
-                        postString(
-                            "teamCollection/createTeamCollection",
-                            repoFolderPath
-                        );
-                }}
-            />
+            <RegistrationDialogLauncher />
         </BloomDialog>
     );
 };

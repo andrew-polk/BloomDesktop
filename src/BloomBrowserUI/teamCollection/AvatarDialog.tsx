@@ -15,6 +15,7 @@ import {
     DialogBottomLeftButtons,
     DialogTitle
 } from "../react_components/BloomDialog/BloomDialog";
+import { showRegistrationDialog } from "../react_components/registrationDialog";
 
 // Dialog shown (when props.open is true) in response to the "About my Avatar..." menu item
 // in the TeamCollectionBookStatusPanel.
@@ -88,7 +89,11 @@ export const AvatarDialog: React.FunctionComponent<{
                         temporarilyDisableI18nWarning={true}
                         onClick={() => {
                             props.close();
-                            post("teamCollection/showRegistrationDialog");
+                            showRegistrationDialog({
+                                mayChangeEmail: true,
+                                registrationIsOptional: true,
+                                emailRequiredForTeamCollection: true
+                            });
                         }}
                         hasText={true}
                     >

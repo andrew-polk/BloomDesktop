@@ -23,12 +23,15 @@ import { get, postJson } from "../utils/bloomApi";
 import { ShowEditViewDialog } from "../bookEdit/editViewFrame";
 import { WireUpForWinforms } from "../utils/WireUpWinform";
 
-export const RegistrationDialogLauncher: React.FunctionComponent<{
-    dialogEnvironment?: IBloomDialogEnvironmentParams;
+interface IRegistrationDialogProps {
     mayChangeEmail?: boolean;
     registrationIsOptional?: boolean;
     emailRequiredForTeamCollection?: boolean;
     onSave?: (isValidEmail: boolean) => void;
+}
+
+export const RegistrationDialogLauncher: React.FunctionComponent<IRegistrationDialogProps & {
+    dialogEnvironment?: IBloomDialogEnvironmentParams;
 }> = props => {
     // eslint needed useSetup and useEvent to be in the same order on every render
     const useSetup = useSetupBloomDialog(props.dialogEnvironment);
@@ -67,19 +70,23 @@ export const RegistrationDialogLauncher: React.FunctionComponent<{
     ) : null;
 };
 
-export const RegistrationDialog: React.FunctionComponent<{
+export const RegistrationDialog: React.FunctionComponent<IRegistrationDialogProps & {
     closeDialog: () => void;
     showDialog: () => void;
     propsForBloomDialog: IBloomDialogProps;
-    mayChangeEmail?: boolean;
-    registrationIsOptional?: boolean;
-    emailRequiredForTeamCollection?: boolean;
-    onSave?: (isValidEmail: boolean) => void;
 }> = props => {
-    const mayChangeEmail = props.mayChangeEmail ?? true;
-    const registrationIsOptional = props.registrationIsOptional ?? true;
+    const mayChangeEmail =
+        props.mayChangeEmail ??
+        externallySetRegistrationDialogProps?.mayChangeEmail ??
+        true;
+    const registrationIsOptional =
+        props.registrationIsOptional ??
+        externallySetRegistrationDialogProps?.registrationIsOptional ??
+        true;
     const emailRequiredForTeamCollection =
-        props.emailRequiredForTeamCollection ?? false;
+        props.emailRequiredForTeamCollection ??
+        externallySetRegistrationDialogProps?.emailRequiredForTeamCollection ??
+        false;
     const [isValidEmail, setIsValidEmail] = useState(true);
     const [formIsFilled, setFormIsFilled] = useState(false);
     const [info, setInfo] = useState({
@@ -142,7 +149,9 @@ export const RegistrationDialog: React.FunctionComponent<{
     }
 
     const closeDialog = () => {
-        props.onSave?.(isValidEmail);
+        const onSave =
+            props.onSave ?? externallySetRegistrationDialogProps?.onSave;
+        onSave?.(isValidEmail);
         props.closeDialog();
     };
 
@@ -296,6 +305,8 @@ export const RegistrationDialog: React.FunctionComponent<{
 
 let show: () => void = () => {};
 
+let externallySetRegistrationDialogProps: IRegistrationDialogProps | undefined;
+
 export function showRegistrationDialogForEditTab(
     mayChangeEmail?: boolean,
     registrationIsOptional?: boolean,
@@ -311,7 +322,10 @@ export function showRegistrationDialogForEditTab(
     show();
 }
 
-export function showRegistrationDialog() {
+export function showRegistrationDialog(
+    registrationDialogProps: IRegistrationDialogProps
+) {
+    externallySetRegistrationDialogProps = registrationDialogProps;
     show();
 }
 
